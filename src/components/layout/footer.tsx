@@ -16,7 +16,7 @@ export default function Footer() {
       <div className="container mx-auto px-6 py-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-lg font-bold font-headline text-foreground">Service Hub</h3>
+            <h3 className="text-lg font-bold font-headline text-foreground">Shinnovation Co</h3>
             <p className="mt-2 text-sm">
               On-demand Home Services You Can Trust.
             </p>
@@ -59,7 +59,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-6 text-center text-sm">
-           {year && <p>&copy; {year} Service Hub. All rights reserved.</p>}
+           {year && <p>&copy; {year} Shinnovation Co. All rights reserved.</p>}
         </div>
       </div>
     </footer>

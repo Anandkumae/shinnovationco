@@ -97,7 +97,7 @@ export default function JoinProviderPage() {
                   Join Our Network of Professionals
                 </h1>
                 <p className="max-w-2xl mx-auto text-muted-foreground md:text-xl/relaxed">
-                  Ready to grow your business? Fill out the form below to apply to become a verified Service Hub provider.
+                  Ready to grow your business? Fill out the form below to apply to become a verified Shinnovation Co provider.
                 </p>
               </div>
               <div className="mt-12">

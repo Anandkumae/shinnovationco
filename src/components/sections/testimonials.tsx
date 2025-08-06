@@ -32,7 +32,7 @@ const testimonials: Testimonial[] = [
     service: "Home Cleaning"
   },
   {
-    quote: "I needed an urgent plumbing fix, and Service Hub delivered. The plumber was knowledgeable, friendly, and fixed the issue in no time.",
+    quote: "I needed an urgent plumbing fix, and Shinnovation Co delivered. The plumber was knowledgeable, friendly, and fixed the issue in no time.",
     name: "Michael Chen",
     title: "Renter",
     avatar: "https://placehold.co/100x100.png",

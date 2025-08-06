@@ -9,7 +9,7 @@ export default function Header() {
       <div className="container mx-auto flex h-16 max-w-screen-2xl items-center justify-between px-6">
         <Link href="/" className="flex items-center gap-2">
           <Wrench className="h-6 w-6 text-primary" />
-          <span className="text-lg font-bold font-headline">Service Hub</span>
+          <span className="text-lg font-bold font-headline">Shinnovation Co</span>
         </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
           <Link href="/#services" className="transition-colors hover:text-primary">Services</Link>
@@ -36,7 +36,7 @@ export default function Header() {
               <div className="grid gap-6 p-6">
                 <Link href="/" className="flex items-center gap-2 mb-4">
                   <Wrench className="h-6 w-6 text-primary" />
-                  <span className="text-lg font-bold font-headline">Service Hub</span>
+                  <span className="text-lg font-bold font-headline">Shinnovation Co</span>
                 </Link>
                 <nav className="grid gap-4 text-lg">
                   <Link href="/#services" className="transition-colors hover:text-primary">Services</Link>

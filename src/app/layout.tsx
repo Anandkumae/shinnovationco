@@ -5,7 +5,7 @@ import SafeHydrate from '@/components/safe-hydrate';
 import Chatbot from '@/components/chatbot';
 
 export const metadata: Metadata = {
-  title: 'Service Hub',
+  title: 'Shinnovation Co',
   description: 'On-demand Home Services You Can Trust',
 };
 
