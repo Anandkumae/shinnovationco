@@ -5,10 +5,11 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 
 export default function Footer() {
-  const [year, setYear] = useState<number | null>(null);
+  const [year, setYear] = useState(new Date().getFullYear());
+  const [isClient, setIsClient] = useState(false);
 
   useEffect(() => {
-    setYear(new Date().getFullYear());
+    setIsClient(true);
   }, []);
 
   return (
@@ -68,7 +69,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-4 text-center text-sm text-muted-foreground">
-          <p>&copy; {year || new Date().getFullYear()} Service Hub. All rights reserved.</p>
+           <p>&copy; {isClient ? year : new Date().getFullYear()} Service Hub. All rights reserved.</p>
         </div>
       </div>
     </footer>
