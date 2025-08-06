@@ -2,3 +2,4 @@
 import './flows/contact-us-flow';
 import './flows/analyze-contact-us-flow';
 import './flows/chatbot-flow';
+import './flows/join-provider-flow';

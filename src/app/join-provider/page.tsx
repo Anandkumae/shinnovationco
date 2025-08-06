@@ -27,6 +27,7 @@ import { useToast } from "@/hooks/use-toast"
 import { useState } from "react"
 import Header from "@/components/layout/header"
 import Footer from "@/components/layout/footer"
+import { saveProviderApplication } from "@/ai/flows/join-provider-flow"
 
 const formSchema = z.object({
   name: z.string().min(2, {
@@ -58,16 +59,17 @@ export default function JoinProviderPage() {
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
     setIsSubmitting(true)
-    console.log("Provider application submitted:", values)
-    // Here you would typically send the data to your backend
     try {
-      // Simulate API call
-      await new Promise(resolve => setTimeout(resolve, 1000));
-      toast({
-        title: "Application Submitted!",
-        description: "Thank you for your interest. We will review your application and get back to you soon.",
-      })
-      form.reset()
+      const result = await saveProviderApplication(values);
+      if (result.success) {
+        toast({
+          title: "Application Submitted!",
+          description: "Thank you for your interest. We will review your application and get back to you soon.",
+        })
+        form.reset()
+      } else {
+        throw new Error("Failed to save application.");
+      }
     } catch (error) {
        toast({
         variant: "destructive",

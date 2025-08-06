@@ -10,6 +10,8 @@
 import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
 import { analyzeContactMessage } from './analyze-contact-us-flow';
+import { db } from '@/services/firebase';
+import { collection, addDoc, serverTimestamp } from 'firebase/firestore';
 
 const ContactUsInputSchema = z.object({
   name: z.string().describe('The name of the person sending the message.'),
@@ -38,16 +40,27 @@ const contactUsFlow = ai.defineFlow(
     outputSchema: ContactUsOutputSchema,
   },
   async (input) => {
-    // In a real application, you would save the message to a database here.
-    // For this prototype, we'll just log it to the server console.
     console.log('Received contact message:', input);
 
     const analysis = await analyzeContactMessage({ message: input.message });
 
-    // Simulate a successful save
-    return {
-      success: true,
-      ...analysis
-    };
+    try {
+      await addDoc(collection(db, "contacts"), {
+        ...input,
+        ...analysis,
+        createdAt: serverTimestamp(),
+      });
+       return {
+        success: true,
+        ...analysis
+      };
+    } catch (error) {
+      console.error("Error saving contact message to Firestore:", error);
+      return {
+        success: false,
+        category: "N/A",
+        sentiment: "N/A"
+      }
+    }
   }
 );
