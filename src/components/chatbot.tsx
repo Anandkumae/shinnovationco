@@ -7,6 +7,7 @@ import { Input } from '@/components/ui/input';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { MessageCircle, X, Bot, User, Loader2 } from 'lucide-react';
 import { chat } from '@/ai/flows/chatbot-flow';
+import { motion } from 'framer-motion';
 
 interface Message {
   role: 'user' | 'bot';
@@ -64,9 +65,19 @@ export default function Chatbot() {
   if (!isOpen) {
     return (
       <div className="fixed bottom-6 right-6 flex flex-col items-center gap-2 z-50">
-        <div className="bg-background border rounded-full px-4 py-2 shadow-lg animate-bounce">
-            <p className="text-sm text-foreground">Have any questions? Ask me!</p>
-        </div>
+        <motion.div
+          animate={{
+            opacity: [0, 1, 1, 0],
+          }}
+          transition={{
+            duration: 3,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+          className="bg-background border rounded-full px-4 py-2 shadow-lg"
+        >
+          <p className="text-sm text-foreground">Have any questions? Ask me!</p>
+        </motion.div>
         <Button
             className="rounded-full w-16 h-16 shadow-lg"
             onClick={() => setIsOpen(true)}
