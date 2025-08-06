@@ -1,0 +1,47 @@
+'use server';
+/**
+ * @fileOverview A flow to handle contact form submissions.
+ *
+ * - saveContactMessage - A function that handles saving the contact message.
+ * - ContactUsInput - The input type for the saveContactMessage function.
+ * - ContactUsOutput - The return type for the saveContactMessage function.
+ */
+
+import {ai} from '@/ai/genkit';
+import {z} from 'genkit';
+
+const ContactUsInputSchema = z.object({
+  name: z.string().describe('The name of the person sending the message.'),
+  email: z.string().email().describe('The email of the person.'),
+  message: z.string().describe('The message content.'),
+});
+export type ContactUsInput = z.infer<typeof ContactUsInputSchema>;
+
+const ContactUsOutputSchema = z.object({
+  success: z.boolean().describe('Whether the message was saved successfully.'),
+});
+export type ContactUsOutput = z.infer<typeof ContactUsOutputSchema>;
+
+export async function saveContactMessage(
+  input: ContactUsInput
+): Promise<ContactUsOutput> {
+  return contactUsFlow(input);
+}
+
+const contactUsFlow = ai.defineFlow(
+  {
+    name: 'contactUsFlow',
+    inputSchema: ContactUsInputSchema,
+    outputSchema: ContactUsOutputSchema,
+  },
+  async (input) => {
+    // In a real application, you would save the message to a database here.
+    // For this prototype, we'll just log it to the server console.
+    console.log('Received contact message:', input);
+
+    // Simulate a successful save
+    return {
+      success: true,
+    };
+  }
+);
