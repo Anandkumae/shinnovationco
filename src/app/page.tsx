@@ -1,6 +1,7 @@
 import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 import Hero from '@/components/sections/hero';
+import OurMission from '@/components/sections/our-mission';
 import OurPurpose from '@/components/sections/our-purpose';
 import HowItWorks from '@/components/sections/how-it-works';
 import Services from '@/components/sections/services';
@@ -15,6 +16,7 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
+        <OurMission />
         <OurPurpose />
         <HowItWorks />
         <Services />
