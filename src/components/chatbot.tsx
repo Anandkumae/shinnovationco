@@ -63,13 +63,18 @@ export default function Chatbot() {
 
   if (!isOpen) {
     return (
-      <Button
-        className="fixed bottom-6 right-6 rounded-full w-16 h-16 shadow-lg"
-        onClick={() => setIsOpen(true)}
-        aria-label="Open chat"
-      >
-        <MessageCircle className="w-8 h-8" />
-      </Button>
+      <div className="fixed bottom-6 right-6 flex flex-col items-center gap-2 z-50">
+        <div className="bg-background border rounded-full px-4 py-2 shadow-lg animate-bounce">
+            <p className="text-sm text-foreground">Have any questions? Ask me!</p>
+        </div>
+        <Button
+            className="rounded-full w-16 h-16 shadow-lg"
+            onClick={() => setIsOpen(true)}
+            aria-label="Open chat"
+        >
+            <MessageCircle className="w-8 h-8" />
+        </Button>
+      </div>
     );
   }
 
