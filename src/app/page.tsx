@@ -5,9 +5,10 @@ import HowItWorks from '@/components/sections/how-it-works';
 import Services from '@/components/sections/services';
 import WhyChooseUs from '@/components/sections/why-choose-us';
 import Testimonials from '@/components/sections/testimonials';
-import JoinProvider from '@/components/sections/join-provider';
-import Contact from '@/components/sections/contact';
+import Mission from '@/components/sections/mission';
+import Biosphere from '@/components/sections/biosphere';
 import SplitCTA from '@/components/sections/split-cta';
+import Contact from '@/components/sections/contact';
 
 export default function Home() {
   return (
@@ -18,6 +19,8 @@ export default function Home() {
         <HowItWorks />
         <Services />
         <WhyChooseUs />
+        <Mission />
+        <Biosphere />
         <Testimonials />
         <SplitCTA />
         <Contact />
