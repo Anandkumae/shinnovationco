@@ -17,6 +17,7 @@ const ContactUsInputSchema = z.object({
   name: z.string().describe('The name of the person sending the message.'),
   email: z.string().email().describe('The email of the person.'),
   message: z.string().describe('The message content.'),
+  service: z.string().optional().describe('The service the user is interested in.'),
 });
 export type ContactUsInput = z.infer<typeof ContactUsInputSchema>;
 
@@ -45,11 +46,17 @@ const contactUsFlow = ai.defineFlow(
     const analysis = await analyzeContactMessage({ message: input.message });
 
     try {
-      await addDoc(collection(db, "contacts"), {
+      const docToSave: Record<string, any> = {
         ...input,
         ...analysis,
         createdAt: serverTimestamp(),
-      });
+      };
+      
+      if (!input.service) {
+        delete docToSave.service;
+      }
+
+      await addDoc(collection(db, "contacts"), docToSave);
        return {
         success: true,
         ...analysis

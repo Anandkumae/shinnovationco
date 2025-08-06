@@ -5,7 +5,6 @@ import { Home, Wind, Wrench, Scissors, Utensils, Paintbrush, Dog, Shirt } from "
 import { motion } from "framer-motion";
 import type { LucideProps } from "lucide-react";
 import type { ForwardRefExoticComponent, RefAttributes } from "react";
-import Link from "next/link";
 
 interface Service {
   name: string;
@@ -35,6 +34,19 @@ export default function Services() {
       },
     }),
   };
+  
+  const handleBookNowClick = (serviceName: string) => {
+    // Dispatch a custom event with the service name
+    const event = new CustomEvent('select-service', { detail: { service: serviceName } });
+    window.dispatchEvent(event);
+
+    // Scroll to the contact section
+    const contactSection = document.getElementById('contact');
+    if (contactSection) {
+      contactSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
 
   return (
     <section id="services" className="py-16 md:py-24">
@@ -70,9 +82,13 @@ export default function Services() {
                   <h3 className="text-xl font-bold">{service.name}</h3>
                 </CardContent>
                 <CardFooter className="p-4 bg-muted/60">
-                  <Link href="/#contact" className="w-full">
-                    <Button variant="ghost" className="w-full hover:bg-primary/20">Book Now</Button>
-                  </Link>
+                  <Button 
+                    variant="ghost" 
+                    className="w-full hover:bg-primary/20"
+                    onClick={() => handleBookNowClick(service.name)}
+                  >
+                    Book Now
+                  </Button>
                 </CardFooter>
               </Card>
             </motion.div>

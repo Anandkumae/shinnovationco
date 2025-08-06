@@ -4,6 +4,7 @@ import { zodResolver } from "@hookform/resolvers/zod"
 import { useForm } from "react-hook-form"
 import { z } from "zod"
 import { motion } from "framer-motion"
+import { useEffect } from "react"
 
 import { Button } from "@/components/ui/button"
 import {
@@ -30,6 +31,7 @@ const formSchema = z.object({
   message: z.string().min(10, {
     message: "Message must be at least 10 characters.",
   }),
+  service: z.string().optional(),
 })
 
 export default function Contact() {
@@ -42,8 +44,29 @@ export default function Contact() {
       name: "",
       email: "",
       message: "",
+      service: "",
     },
   })
+  
+  useEffect(() => {
+    const handleServiceSelect = (event: Event) => {
+      const customEvent = event as CustomEvent<{ service: string }>;
+      form.setValue("service", customEvent.detail.service);
+      
+      const serviceField = document.getElementById('service-selection');
+      const serviceName = document.getElementById('service-name');
+      if (serviceField && serviceName) {
+        serviceName.textContent = `Booking Inquiry for: ${customEvent.detail.service}`;
+        serviceField.style.display = 'block';
+      }
+    };
+
+    window.addEventListener('select-service', handleServiceSelect);
+
+    return () => {
+      window.removeEventListener('select-service', handleServiceSelect);
+    };
+  }, [form]);
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
     setIsSubmitting(true)
@@ -54,7 +77,9 @@ export default function Contact() {
           title: "Message Sent! We'll be in touch.",
           description: `Category: ${result.category} | Sentiment: ${result.sentiment}`,
         })
-        form.reset()
+        form.reset();
+        const serviceField = document.getElementById('service-selection');
+        if (serviceField) serviceField.style.display = 'none';
       } else {
         throw new Error("Failed to send message.")
       }
@@ -89,8 +114,18 @@ export default function Contact() {
               </p>
             </div>
             <div className="space-y-4">
+                <div id="service-selection" style={{display: 'none'}} className="bg-primary/10 p-4 rounded-lg text-center">
+                  <p id="service-name" className="font-semibold text-primary"></p>
+                </div>
                 <Form {...form}>
                   <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+                    <FormField
+                      control={form.control}
+                      name="service"
+                      render={({ field }) => (
+                        <input type="hidden" {...field} />
+                      )}
+                    />
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <FormField
                         control={form.control}
