@@ -6,17 +6,17 @@ export default function HowItWorks() {
     {
       icon: <ListChecks className="w-10 h-10 text-primary" />,
       title: "Select a Service",
-      description: "Browse our wide range of professional services and choose the one you need."
+      description: "Dive into our comprehensive catalog of home and personal services. From plumbing to pampering, find exactly what you need with transparent pricing and detailed descriptions."
     },
     {
       icon: <CalendarClock className="w-10 h-10 text-primary" />,
       title: "Choose Date & Time",
-      description: "Pick a convenient date and time slot that works best for your schedule."
+      description: "Your convenience is key. Our flexible scheduling system allows you to book a service for a time that fits perfectly into your life, whether it's today, next week, or next month."
     },
     {
       icon: <Wrench className="w-10 h-10 text-primary" />,
-      title: "Get it Done",
-      description: "A verified professional will arrive on time and get the job done right."
+      title: "Get it Done by Professionals",
+      description: "A skilled and verified service provider will arrive at your location on schedule. Relax while they handle the job efficiently, leaving you with perfect results and peace of mind."
     }
   ];
 
@@ -26,7 +26,7 @@ export default function HowItWorks() {
         <div className="text-center space-y-4">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">How It Works</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Booking a service is as easy as 1, 2, 3.
+            Booking a trusted professional is as easy as 1, 2, 3.
           </p>
         </div>
         <div className="mt-12 grid gap-8 md:grid-cols-3">
