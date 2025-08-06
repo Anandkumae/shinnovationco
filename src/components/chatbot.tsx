@@ -23,7 +23,7 @@ export default function Chatbot() {
   useEffect(() => {
     if (isOpen && messages.length === 0) {
       setMessages([
-        { role: 'bot', text: "Hello! I'm the Service Hub assistant. How can I help you today?" }
+        { role: 'bot', text: "Have any questions? Ask me!" }
       ]);
     }
   }, [isOpen, messages.length]);
