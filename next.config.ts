@@ -18,6 +18,11 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  compiler: {
+    jsx: {
+      suppressHydrationWarning: true,
+    }
+  }
 };
 
 export default nextConfig;
