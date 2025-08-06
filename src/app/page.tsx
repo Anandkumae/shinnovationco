@@ -3,6 +3,7 @@ import Footer from '@/components/layout/footer';
 import Hero from '@/components/sections/hero';
 import OurMission from '@/components/sections/our-mission';
 import OurPurpose from '@/components/sections/our-purpose';
+import BiosphereCentered from '@/components/sections/biosphere-centered';
 import HowItWorks from '@/components/sections/how-it-works';
 import Services from '@/components/sections/services';
 import WhyChooseUs from '@/components/sections/why-choose-us';
@@ -18,6 +19,7 @@ export default function Home() {
         <Hero />
         <OurMission />
         <OurPurpose />
+        <BiosphereCentered />
         <HowItWorks />
         <Services />
         <WhyChooseUs />
