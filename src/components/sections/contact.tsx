@@ -51,8 +51,8 @@ export default function Contact() {
       const result = await saveContactMessage(values);
       if (result.success) {
         toast({
-          title: "Message Sent!",
-          description: "Thanks for reaching out. We'll get back to you soon.",
+          title: "Message Sent! We'll be in touch.",
+          description: `Category: ${result.category} | Sentiment: ${result.sentiment}`,
         })
         form.reset()
       } else {
@@ -135,7 +135,7 @@ export default function Contact() {
                     )}
                   />
                   <Button type="submit" className="w-full" disabled={isSubmitting}>
-                    {isSubmitting ? 'Sending...' : 'Send Message'}
+                    {isSubmitting ? 'Analyzing...' : 'Send Message'}
                   </Button>
                 </form>
               </Form>

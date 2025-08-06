@@ -9,6 +9,7 @@
 
 import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
+import { analyzeContactMessage } from './analyze-contact-us-flow';
 
 const ContactUsInputSchema = z.object({
   name: z.string().describe('The name of the person sending the message.'),
@@ -19,6 +20,8 @@ export type ContactUsInput = z.infer<typeof ContactUsInputSchema>;
 
 const ContactUsOutputSchema = z.object({
   success: z.boolean().describe('Whether the message was saved successfully.'),
+  category: z.string().describe('The category of the message.'),
+  sentiment: z.string().describe('The sentiment of the message.'),
 });
 export type ContactUsOutput = z.infer<typeof ContactUsOutputSchema>;
 
@@ -39,9 +42,12 @@ const contactUsFlow = ai.defineFlow(
     // For this prototype, we'll just log it to the server console.
     console.log('Received contact message:', input);
 
+    const analysis = await analyzeContactMessage({ message: input.message });
+
     // Simulate a successful save
     return {
       success: true,
+      ...analysis
     };
   }
 );
