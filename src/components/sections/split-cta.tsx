@@ -1,6 +1,7 @@
 'use client'
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
+import Link from "next/link";
 
 export default function SplitCTA() {
   return (
@@ -19,9 +20,11 @@ export default function SplitCTA() {
               Ready to get things done? Find and book a top-rated professional for any task in just a few clicks.
             </p>
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-                <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
-                    Book Now
-                </Button>
+                <Link href="/#services">
+                  <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
+                      Book Now
+                  </Button>
+                </Link>
             </motion.div>
           </motion.div>
           <motion.div 
@@ -36,9 +39,11 @@ export default function SplitCTA() {
               Join our network of skilled professionals to reach more customers and take your business to the next level.
             </p>
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-                <Button size="lg" variant="secondary">
-                    Become a Provider
-                </Button>
+                <Link href="/join-provider">
+                  <Button size="lg" variant="secondary">
+                      Become a Provider
+                  </Button>
+                </Link>
             </motion.div>
           </motion.div>
         </div>

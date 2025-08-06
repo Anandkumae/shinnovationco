@@ -5,6 +5,7 @@ import { Home, Wind, Wrench, Scissors, Utensils, Paintbrush, Dog, Shirt } from "
 import { motion } from "framer-motion";
 import type { LucideProps } from "lucide-react";
 import type { ForwardRefExoticComponent, RefAttributes } from "react";
+import Link from "next/link";
 
 interface Service {
   name: string;
@@ -69,7 +70,9 @@ export default function Services() {
                   <h3 className="text-xl font-bold">{service.name}</h3>
                 </CardContent>
                 <CardFooter className="p-4 bg-muted/60">
-                  <Button variant="ghost" className="w-full hover:bg-primary/20">Book Now</Button>
+                  <Link href="/#contact" className="w-full">
+                    <Button variant="ghost" className="w-full hover:bg-primary/20">Book Now</Button>
+                  </Link>
                 </CardFooter>
               </Card>
             </motion.div>

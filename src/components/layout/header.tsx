@@ -12,13 +12,17 @@ export default function Header() {
           <span className="text-lg font-bold font-headline">Service Hub</span>
         </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
-          <Link href="#services" className="transition-colors hover:text-primary">Services</Link>
-          <Link href="#why-us" className="transition-colors hover:text-primary">Why Us</Link>
-          <Link href="#contact" className="transition-colors hover:text-primary">Contact</Link>
+          <Link href="/#services" className="transition-colors hover:text-primary">Services</Link>
+          <Link href="/#why-us" className="transition-colors hover:text-primary">Why Us</Link>
+          <Link href="/#contact" className="transition-colors hover:text-primary">Contact</Link>
         </nav>
         <div className="hidden md:flex items-center gap-4">
-          <Button variant="secondary">Join as a Provider</Button>
-          <Button className="bg-accent text-accent-foreground hover:bg-accent/90">Book a Service</Button>
+          <Link href="/join-provider">
+            <Button variant="secondary">Join as a Provider</Button>
+          </Link>
+          <Link href="/#services">
+            <Button className="bg-accent text-accent-foreground hover:bg-accent/90">Book a Service</Button>
+          </Link>
         </div>
         <div className="md:hidden">
           <Sheet>
@@ -35,13 +39,17 @@ export default function Header() {
                   <span className="text-lg font-bold font-headline">Service Hub</span>
                 </Link>
                 <nav className="grid gap-4 text-lg">
-                  <Link href="#services" className="transition-colors hover:text-primary">Services</Link>
-                  <Link href="#why-us" className="transition-colors hover:text-primary">Why Us</Link>
-                  <Link href="#contact" className="transition-colors hover:text-primary">Contact</Link>
+                  <Link href="/#services" className="transition-colors hover:text-primary">Services</Link>
+                  <Link href="/#why-us" className="transition-colors hover:text-primary">Why Us</Link>
+                  <Link href="/#contact" className="transition-colors hover:text-primary">Contact</Link>
                 </nav>
                 <div className="grid gap-4 pt-4">
-                  <Button className="bg-accent text-accent-foreground hover:bg-accent/90">Book a Service</Button>
-                  <Button variant="secondary">Become a Provider</Button>
+                  <Link href="/#services">
+                    <Button className="w-full bg-accent text-accent-foreground hover:bg-accent/90">Book a Service</Button>
+                  </Link>
+                  <Link href="/join-provider">
+                    <Button variant="secondary" className="w-full">Become a Provider</Button>
+                  </Link>
                 </div>
               </div>
             </SheetContent>
