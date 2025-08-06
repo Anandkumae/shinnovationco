@@ -2,6 +2,7 @@ import type {Metadata} from 'next';
 import { Toaster } from "@/components/ui/toaster"
 import './globals.css';
 import SafeHydrate from '@/components/safe-hydrate';
+import Chatbot from '@/components/chatbot';
 
 export const metadata: Metadata = {
   title: 'Service Hub',
@@ -23,6 +24,7 @@ export default function RootLayout({
       <body className="font-body antialiased">
         <SafeHydrate>
           {children}
+          <Chatbot />
           <Toaster />
         </SafeHydrate>
       </body>
