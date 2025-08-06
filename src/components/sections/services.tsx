@@ -37,21 +37,21 @@ export default function Services() {
   };
 
   return (
-    <section id="services" className="py-20 md:py-32">
+    <section id="services" className="py-16 md:py-24">
       <div className="container mx-auto px-6">
         <motion.div 
           initial={{ opacity: 0, y: -20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           viewport={{ once: true }}
-          className="text-center space-y-4"
+          className="text-center space-y-3"
         >
           <h2 className="text-3xl md:text-5xl font-bold font-headline">Dynamic Services Grid</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             Find the right professional for any job, big or small.
           </p>
         </motion.div>
-        <div className="mt-16 grid gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
           {services.map((service, index) => (
             <motion.div
               key={service.name}
@@ -63,7 +63,7 @@ export default function Services() {
               whileHover={{ scale: 1.05, transition: { duration: 0.2 } }}
             >
               <Card className="overflow-hidden group bg-muted/40 shadow-lg h-full flex flex-col">
-                <CardContent className="p-8 flex-grow flex flex-col items-center justify-center text-center">
+                <CardContent className="p-6 flex-grow flex flex-col items-center justify-center text-center">
                   <div className="p-4 bg-background rounded-full mb-4">
                     <service.icon className="w-10 h-10 text-primary" />
                   </div>

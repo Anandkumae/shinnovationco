@@ -46,14 +46,14 @@ export default function WhyChooseUs() {
   };
 
   return (
-    <section id="why-us" className="py-20 md:py-32">
+    <section id="why-us" className="py-16 md:py-24">
       <div className="container mx-auto px-6">
         <motion.div 
           initial={{ opacity: 0, y: -20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           viewport={{ once: true }}
-          className="text-center space-y-4"
+          className="text-center space-y-3"
         >
           <h2 className="text-3xl md:text-5xl font-bold font-headline">Why Choose Us?</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
@@ -61,7 +61,7 @@ export default function WhyChooseUs() {
           </p>
         </motion.div>
         <motion.div 
-          className="mt-16 grid gap-10 sm:grid-cols-2 lg:grid-cols-4"
+          className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4"
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"

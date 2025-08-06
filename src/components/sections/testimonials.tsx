@@ -79,21 +79,21 @@ const StarRating = ({ rating }: { rating: number }) => (
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="py-20 md:py-32 bg-muted/20">
+    <section id="testimonials" className="py-16 md:py-24 bg-muted/20">
       <div className="container mx-auto px-6">
         <motion.div 
           initial={{ opacity: 0, y: -20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           viewport={{ once: true }}
-          className="text-center space-y-4"
+          className="text-center space-y-3"
         >
           <h2 className="text-3xl md:text-5xl font-bold font-headline">What Our Clients Say</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             Real stories from satisfied customers.
           </p>
         </motion.div>
-        <div className="mt-16">
+        <div className="mt-12">
           <Carousel
             opts={{
               align: "start",
@@ -101,14 +101,14 @@ export default function Testimonials() {
             }}
             className="w-full"
           >
-            <CarouselContent>
+            <CarouselContent className="-ml-2">
               {testimonials.map((testimonial, index) => (
-                <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                <CarouselItem key={index} className="pl-4 md:basis-1/2 lg:basis-1/3">
                   <div className="p-1 h-full">
                     <Card className="flex flex-col justify-between p-6 bg-background shadow-lg h-full">
                       <div>
                         <StarRating rating={testimonial.rating} />
-                        <blockquote className="mt-4 text-lg text-foreground/90">
+                        <blockquote className="mt-4 text-base text-foreground/90">
                           “{testimonial.quote}”
                         </blockquote>
                       </div>

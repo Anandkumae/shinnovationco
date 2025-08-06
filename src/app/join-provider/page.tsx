@@ -83,7 +83,7 @@ export default function JoinProviderPage() {
     <div className="flex flex-col min-h-screen bg-background">
       <Header />
       <main className="flex-1">
-        <section id="join-provider" className="w-full py-20 md:py-32">
+        <section id="join-provider" className="w-full py-16 md:py-24">
           <div className="container mx-auto px-4 md:px-6">
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
@@ -102,7 +102,7 @@ export default function JoinProviderPage() {
               </div>
               <div className="mt-12">
                 <Form {...form}>
-                  <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6 bg-gradient-to-br from-muted to-transparent p-8 md:p-10 rounded-2xl">
+                  <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6 bg-gradient-to-br from-muted to-transparent p-6 md:p-10 rounded-2xl">
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                       <FormField
                         control={form.control}

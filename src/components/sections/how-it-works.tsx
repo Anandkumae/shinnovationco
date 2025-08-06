@@ -35,21 +35,21 @@ export default function HowItWorks() {
   };
 
   return (
-    <section id="how-it-works" className="py-20 md:py-32 bg-muted/20">
+    <section id="how-it-works" className="py-16 md:py-24 bg-muted/20">
       <div className="container mx-auto px-6">
         <motion.div 
           initial={{ opacity: 0, y: -20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           viewport={{ once: true }}
-          className="text-center space-y-4"
+          className="text-center space-y-3"
         >
           <h2 className="text-3xl md:text-5xl font-bold font-headline">How It Works</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             Booking a trusted professional is as easy as 1, 2, 3.
           </p>
         </motion.div>
-        <div className="mt-16 grid gap-8 md:grid-cols-3">
+        <div className="mt-12 grid gap-8 md:grid-cols-3">
           {steps.map((step, index) => (
             <motion.div
               key={index}

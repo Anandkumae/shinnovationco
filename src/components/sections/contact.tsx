@@ -70,21 +70,21 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="w-full py-20 md:py-32 bg-background">
+    <section id="contact" className="w-full py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4 md:px-6">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           viewport={{ once: true }}
-          className="bg-gradient-to-br from-muted to-transparent p-8 md:p-12 rounded-2xl"
+          className="bg-gradient-to-br from-muted to-transparent p-6 md:p-12 rounded-2xl"
         >
           <div className="grid gap-10 lg:grid-cols-2 items-center">
-            <div className="space-y-4">
+            <div className="space-y-4 text-center lg:text-left">
               <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline text-transparent bg-clip-text bg-gradient-to-r from-secondary to-primary">
                 Get in Touch
               </h2>
-              <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed">
+              <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed mx-auto lg:mx-0">
                 Have questions or want to book a service? Send us a message, and we'll respond as soon as possible.
               </p>
             </div>
