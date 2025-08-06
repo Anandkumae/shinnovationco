@@ -1,83 +1,78 @@
+'use client';
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
-import { Home, Wind, Wrench, Scissors, Utensils, Paintbrush } from "lucide-react";
-import Image from 'next/image';
+import { Button } from "@/components/ui/button";
+import { Home, Wind, Wrench, Scissors, Utensils, Paintbrush, Dog, Shirt } from "lucide-react";
+import { motion } from "framer-motion";
 import type { LucideProps } from "lucide-react";
 import type { ForwardRefExoticComponent, RefAttributes } from "react";
 
 interface Service {
   name: string;
   icon: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>;
-  image: string;
-  imageHint: string;
 }
 
 const services: Service[] = [
-  {
-    name: "Home Cleaning",
-    icon: Home,
-    image: "https://placehold.co/400x300.png",
-    imageHint: "cleaning supplies",
-  },
-  {
-    name: "AC Repair",
-    icon: Wind,
-    image: "https://placehold.co/400x300.png",
-    imageHint: "air conditioner",
-  },
-  {
-    name: "Plumbing",
-    icon: Wrench,
-    image: "https://placehold.co/400x300.png",
-    imageHint: "plumbing pipes",
-  },
-  {
-    name: "Beauty & Salon",
-    icon: Scissors,
-    image: "https://placehold.co/400x300.png",
-    imageHint: "beauty salon",
-  },
-  {
-    name: "Catering",
-    icon: Utensils,
-    image: "https://placehold.co/400x300.png",
-    imageHint: "chef cooking",
-  },
-  {
-    name: "Painting",
-    icon: Paintbrush,
-    image: "https://placehold.co/400x300.png",
-    imageHint: "painting wall",
-  },
+  { name: "Cleaning", icon: Home },
+  { name: "AC Repair", icon: Wind },
+  { name: "Beauty", icon: Scissors },
+  { name: "Pet Grooming", icon: Dog },
+  { name: "Laundry", icon: Shirt },
+  { name: "Plumbing", icon: Wrench },
+  { name: "Catering", icon: Utensils },
+  { name: "Painting", icon: Paintbrush },
 ];
 
 export default function Services() {
+  const cardVariants = {
+    hidden: { opacity: 0, scale: 0.95 },
+    visible: (i: number) => ({
+      opacity: 1,
+      scale: 1,
+      transition: {
+        delay: i * 0.05,
+        duration: 0.3,
+      },
+    }),
+  };
+
   return (
-    <section id="services" className="py-12 md:py-24 lg:py-32 bg-secondary">
+    <section id="services" className="py-20 md:py-32">
       <div className="container mx-auto px-6">
-        <div className="text-center space-y-4">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Our Services</h2>
+        <motion.div 
+          initial={{ opacity: 0, y: -20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+          viewport={{ once: true }}
+          className="text-center space-y-4"
+        >
+          <h2 className="text-3xl md:text-5xl font-bold font-headline">Dynamic Services Grid</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             Find the right professional for any job, big or small.
           </p>
-        </div>
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {services.map((service) => (
-            <Card key={service.name} className="overflow-hidden group shadow-lg hover:shadow-xl transition-shadow duration-300">
-              <CardContent className="p-0">
-                <Image
-                  src={service.image}
-                  alt={service.name}
-                  data-ai-hint={service.imageHint}
-                  width={400}
-                  height={300}
-                  className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
-                />
-              </CardContent>
-              <CardFooter className="p-4 flex items-center gap-4">
-                <service.icon className="w-6 h-6 text-primary" />
-                <h3 className="text-lg font-semibold">{service.name}</h3>
-              </CardFooter>
-            </Card>
+        </motion.div>
+        <div className="mt-16 grid gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+          {services.map((service, index) => (
+            <motion.div
+              key={service.name}
+              custom={index}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              variants={cardVariants}
+              whileHover={{ scale: 1.05, transition: { duration: 0.2 } }}
+            >
+              <Card className="overflow-hidden group bg-muted/40 shadow-lg h-full flex flex-col">
+                <CardContent className="p-8 flex-grow flex flex-col items-center justify-center text-center">
+                  <div className="p-4 bg-background rounded-full mb-4">
+                    <service.icon className="w-10 h-10 text-primary" />
+                  </div>
+                  <h3 className="text-xl font-bold">{service.name}</h3>
+                </CardContent>
+                <CardFooter className="p-4 bg-muted/60">
+                  <Button variant="ghost" className="w-full hover:bg-primary/20">Book Now</Button>
+                </CardFooter>
+              </Card>
+            </motion.div>
           ))}
         </div>
       </div>

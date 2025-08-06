@@ -5,8 +5,8 @@ import { Menu, Wrench } from 'lucide-react';
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container mx-auto flex h-16 items-center justify-between px-6">
+    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+      <div className="container mx-auto flex h-16 max-w-screen-2xl items-center justify-between px-6">
         <Link href="/" className="flex items-center gap-2">
           <Wrench className="h-6 w-6 text-primary" />
           <span className="text-lg font-bold font-headline">Service Hub</span>
@@ -17,8 +17,8 @@ export default function Header() {
           <Link href="#contact" className="transition-colors hover:text-primary">Contact</Link>
         </nav>
         <div className="hidden md:flex items-center gap-4">
-          <Button variant="outline">Become a Provider</Button>
-          <Button>Book a Service</Button>
+          <Button variant="secondary">Join as a Provider</Button>
+          <Button className="bg-accent text-accent-foreground hover:bg-accent/90">Book a Service</Button>
         </div>
         <div className="md:hidden">
           <Sheet>
@@ -30,7 +30,7 @@ export default function Header() {
             </SheetTrigger>
             <SheetContent side="right">
               <div className="grid gap-6 p-6">
-                <Link href="/" className="flex items-center gap-2">
+                <Link href="/" className="flex items-center gap-2 mb-4">
                   <Wrench className="h-6 w-6 text-primary" />
                   <span className="text-lg font-bold font-headline">Service Hub</span>
                 </Link>
@@ -39,9 +39,9 @@ export default function Header() {
                   <Link href="#why-us" className="transition-colors hover:text-primary">Why Us</Link>
                   <Link href="#contact" className="transition-colors hover:text-primary">Contact</Link>
                 </nav>
-                <div className="grid gap-4">
-                  <Button>Book a Service</Button>
-                  <Button variant="outline">Become a Provider</Button>
+                <div className="grid gap-4 pt-4">
+                  <Button className="bg-accent text-accent-foreground hover:bg-accent/90">Book a Service</Button>
+                  <Button variant="secondary">Become a Provider</Button>
                 </div>
               </div>
             </SheetContent>

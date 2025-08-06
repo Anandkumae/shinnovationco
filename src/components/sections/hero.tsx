@@ -1,30 +1,45 @@
+'use client'
 import { Button } from '@/components/ui/button';
-import Image from 'next/image';
+import { motion } from 'framer-motion'
 
 export default function Hero() {
   return (
-    <section className="relative h-[80vh] min-h-[500px] flex items-center justify-center text-white">
-      <Image
-        src="https://placehold.co/1920x1080.png"
-        alt="A modern, clean living room"
-        data-ai-hint="home living room"
-        fill
-        className="object-cover -z-10"
-        priority
-      />
-      <div className="absolute inset-0 bg-black/50 -z-10" />
-      <div className="container mx-auto px-6 text-center">
-        <h1 className="text-4xl md:text-6xl font-bold font-headline drop-shadow-lg">
-          Professional Services at Your Doorstep
-        </h1>
-        <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto drop-shadow-md">
-          From cleaning to appliance repair – trusted experts just a tap away.
-        </p>
-        <div className="mt-8 flex justify-center gap-4">
-          <Button size="lg">Book Now</Button>
-          <Button size="lg" variant="secondary">Join as a Service Provider</Button>
-        </div>
+    <section className="bg-gradient-to-br from-[#10B981] via-[#22D3EE] to-[#FACC15] min-h-screen flex items-center justify-center text-white px-6 -mt-16">
+      <div className="text-center max-w-3xl">
+        <motion.h1 
+          initial={{ opacity: 0, y: -30 }} 
+          animate={{ opacity: 1, y: 0 }} 
+          transition={{ duration: 0.6 }} 
+          className="text-4xl md:text-7xl font-extrabold font-headline mb-4 text-background"
+        >
+          On-demand Home Services You Can Trust
+        </motion.h1>
+        <motion.p 
+          initial={{ opacity: 0 }} 
+          animate={{ opacity: 1 }} 
+          transition={{ delay: 0.2, duration: 0.6 }} 
+          className="text-lg md:text-xl mb-8 text-background/80"
+        >
+          Book top-rated experts for cleaning, beauty, appliances & more
+        </motion.p>
+        <motion.div 
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.4, duration: 0.6 }}
+          className="flex flex-col sm:flex-row justify-center gap-4"
+        >
+          <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+            <Button size="lg" className="w-full sm:w-auto bg-accent text-accent-foreground hover:bg-accent/90 shadow-lg">
+              Book a Service
+            </Button>
+          </motion.div>
+          <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+            <Button size="lg" variant="secondary" className="w-full sm:w-auto shadow-lg">
+              Join as a Provider
+            </Button>
+          </motion.div>
+        </motion.div>
       </div>
     </section>
-  );
+  )
 }
