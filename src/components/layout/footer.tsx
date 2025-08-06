@@ -2,8 +2,15 @@
 
 import { Facebook, Instagram, Linkedin, Twitter } from 'lucide-react';
 import Link from 'next/link';
+import { useEffect, useState } from 'react';
 
 export default function Footer() {
+  const [year, setYear] = useState<number | null>(null);
+
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
+
   return (
     <footer className="bg-secondary text-secondary-foreground mt-auto">
       <div className="container mx-auto px-6 py-8">
@@ -61,7 +68,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-4 text-center text-sm text-muted-foreground">
-           <p>Service Hub. All rights reserved.</p>
+           {year && <p>&copy; {year} Service Hub. All rights reserved.</p>}
         </div>
       </div>
     </footer>
