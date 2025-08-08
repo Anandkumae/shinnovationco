@@ -6,16 +6,6 @@ import { motion } from "framer-motion";
 export default function WhyChooseUs() {
   const features = [
     {
-      icon: <BadgeCheck className="w-8 h-8 text-primary" />,
-      title: "Verified Experts",
-      description: "Every professional on our platform is background-checked and vetted for quality."
-    },
-    {
-      icon: <Lock className="w-8 h-8 text-primary" />,
-      title: "Secure Payments",
-      description: "Pay securely through our platform only after the service is completed to your satisfaction."
-    },
-    {
       icon: <ShieldCheck className="w-8 h-8 text-primary" />,
       title: "Trust & Security",
       description: "Your data and privacy are always protected with industry best practices."
