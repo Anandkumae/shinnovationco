@@ -18,7 +18,7 @@ export default function Biosphere() {
                 <div className="inline-block bg-primary/10 p-4 rounded-full mb-4">
                   <Globe className="w-10 h-10 text-primary" />
                 </div>
-                <h2 className="text-3xl md:text-5xl font-bold font-headline">Biosphere-Centered by Design</h2>
+                <h2 className="text-3xl md:text-5xl font-bold font-headline text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-green-500">Biosphere-Centered by Design</h2>
                 <p className="mt-6 text-lg md:text-xl text-muted-foreground">
                     We build technologies that serve the wellness of our world. Our experiences are not just human-centered; they are designed for the wellness of all living beings. We are committed to creating a sustainable and harmonious future for all.
                 </p>

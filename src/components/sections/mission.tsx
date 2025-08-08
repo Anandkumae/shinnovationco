@@ -19,7 +19,7 @@ export default function Mission() {
               <Target className="w-10 h-10 text-primary" />
             </div>
           </div>
-          <h2 className="text-3xl md:text-5xl font-bold font-headline">Our Purpose-Driven Mission</h2>
+          <h2 className="text-3xl md:text-5xl font-bold font-headline text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-green-500">Our Purpose-Driven Mission</h2>
           <p className="mt-6 text-lg md:text-xl text-muted-foreground">
             To serve and uplift all beings on our planet through meaningful innovation, compassion and conscious action. We believe in creating and promoting technologies that foster the human-nature connection.
           </p>

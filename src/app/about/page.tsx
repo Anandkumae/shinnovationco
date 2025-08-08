@@ -25,7 +25,7 @@ export default function AboutPage() {
                   <div className="bg-primary/10 p-3 rounded-full mr-4">
                     <Target className="w-8 h-8 text-primary" />
                   </div>
-                  <h2 className="text-2xl md:text-3xl font-bold font-headline">Our Mission</h2>
+                  <h2 className="text-2xl md:text-3xl font-bold font-headline text-primary">Our Mission</h2>
                 </div>
                 <p className="text-muted-foreground text-lg">
                   To serve and uplift all beings on our planet through meaningful innovation, compassion and conscious action. We believe in creating and promoting technologies that foster the human-nature connection and make professional services accessible to everyone.
@@ -37,7 +37,7 @@ export default function AboutPage() {
                   <div className="bg-primary/10 p-3 rounded-full mr-4">
                      <Users className="w-8 h-8 text-primary" />
                   </div>
-                  <h2 className="text-2xl md:text-3xl font-bold font-headline">Who We Are</h2>
+                  <h2 className="text-2xl md:text-3xl font-bold font-headline text-primary">Who We Are</h2>
                 </div>
                 <p className="text-muted-foreground text-lg">
                   Shinnovation Co was founded on a simple idea: make it easy to find trusted, skilled professionals for any job, while also creating opportunities for those professionals to grow their businesses. We are a team of technologists, designers, and visionaries passionate about building a platform that is not just human-centered, but biosphere-centered.
@@ -49,7 +49,7 @@ export default function AboutPage() {
                   <div className="bg-primary/10 p-3 rounded-full mr-4">
                     <Globe className="w-8 h-8 text-primary" />
                   </div>
-                  <h2 className="text-2xl md:text-3xl font-bold font-headline">Our Philosophy</h2>
+                  <h2 className="text-2xl md:text-3xl font-bold font-headline text-primary">Our Philosophy</h2>
                 </div>
                 <p className="text-muted-foreground text-lg">
                   We build technologies that serve the wellness of our world. Our experiences are designed for the wellness of all living beings, not just humans. We are committed to creating a sustainable and harmonious future by ensuring every service provided through our platform is done responsibly and consciously.

@@ -80,7 +80,7 @@ export default function WhyChooseUs() {
               >
                 {feature.icon}
               </motion.div>
-              <h3 className="text-xl font-bold font-headline">{feature.title}</h3>
+              <h3 className="text-xl font-bold font-headline text-primary">{feature.title}</h3>
               <p className="mt-2 text-muted-foreground">{feature.description}</p>
             </motion.div>
           ))}
