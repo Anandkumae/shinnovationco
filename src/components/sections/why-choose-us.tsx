@@ -1,6 +1,6 @@
 
 'use client'
-import { BadgeCheck, Lock, Star, Clock, ShieldCheck } from "lucide-react";
+import { BadgeCheck, Lock, ShieldCheck, Users } from "lucide-react";
 import { motion } from "framer-motion";
 
 export default function WhyChooseUs() {
@@ -21,9 +21,9 @@ export default function WhyChooseUs() {
       description: "Your data and privacy are always protected with industry best practices."
     },
     {
-      icon: <Clock className="w-8 h-8 text-primary" />,
-      title: "24/7 Availability",
-      description: "Our customer support team is available around the clock to help with any issues."
+      icon: <Users className="w-8 h-8 text-primary" />,
+      title: "Expansive Mindset",
+      description: "Everything we do is designed for real people and real needs."
     }
   ];
 
