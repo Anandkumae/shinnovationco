@@ -1,9 +1,9 @@
 import * as React from 'react';
 import Image from 'next/image';
 
-const Logo = ({ className, ...props }: React.SVGProps<SVGSVGElement>) => (
+const Logo = ({ className, ...props }: React.ImgHTMLAttributes<HTMLImageElement>) => (
     <Image
-        src="/logo.png"
+        src="/logo.jpeg"
         alt="The Shinnovation Co Logo"
         width={40}
         height={40}
