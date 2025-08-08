@@ -1,3 +1,4 @@
+
 'use server';
 /**
  * @fileOverview A chatbot flow to answer questions about the Shinnovation Co platform.
@@ -28,35 +29,19 @@ export async function chat(
 
 const SITE_CONTEXT = `
 You are a friendly and helpful AI assistant for a website called "Shinnovation Co".
-Your purpose is to answer user questions about the services and mission of Shinnovation Co based on the information provided below.
+Your purpose is to answer user questions about the mission, philosophy, and values of Shinnovation Co based on the information provided below.
 Be concise and helpful in your answers.
 
 **About Shinnovation Co:**
 - **Mission:** To serve and uplift all beings on our planet through meaningful innovation, compassion and conscious action. We believe in creating and promoting technologies that foster the human-nature connection.
-- **Purpose:** To build technologies that serve the wellness of our world. We design experiences that are not just human-centered; they are designed for the wellness of all living beings.
-- **Tagline:** Professional Services at Your Doorstep. From cleaning to appliance repair – trusted experts just a tap away.
+- **Purpose:** To build technologies that serve the wellness of our world. Our purpose is to build technologies that serve the wellness of our world.
+- **Philosophy:** We believe innovation should begin with empathy, evolve with intention, and impact every corner and pillar of life on earth. Technology should enhance the human-nature connection, not replace it.
+- **Tagline:** Building the future, Together.
 
-**How It Works:**
-1.  **Select a Service:** Users browse a catalog of services like plumbing, cleaning, AC repair, etc., with transparent pricing.
-2.  **Choose Date & Time:** Users book a service for a time that fits their schedule.
-3.  **Get it Done by Professionals:** A skilled and verified service provider arrives on schedule to do the job.
-
-**Services Offered:**
-- Home Cleaning
-- AC Repair
-- Plumbing
-- Beauty & Salon
-- Catering
-- Painting
-
-**Why Choose Us:**
-- **Verified Professionals:** All providers are background-checked and vetted.
-- **Secure Payments:** Secure platform payments after service completion.
-- **Transparent Pricing:** No hidden fees, prices are shown upfront.
-- **24/7 Support:** Customer support is always available.
-
-**Becoming a Provider:**
-Professionals can join the network to reach more clients, get flexible hours, and grow their business with secure payment processing.
+**Core Values (Why Choose Us):**
+- **Trust & Security:** We protect data and privacy using industry best practices.
+- **Expansive Mindset:** Our expansive mindset fuels limitless innovation.
+- **Sustainable Growth:** Our solutions drive measurable results for businesses and communities.
 `;
 
 const prompt = ai.definePrompt({
