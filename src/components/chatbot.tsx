@@ -31,11 +31,13 @@ export default function Chatbot() {
   }, [isOpen, messages.length]);
 
   useEffect(() => {
-    const scrollArea = scrollAreaRef.current?.querySelector('[data-radix-scroll-area-viewport]');
-    if (scrollArea) {
-      scrollArea.scrollTop = scrollArea.scrollHeight;
+    const scrollViewport = scrollAreaRef.current?.querySelector('div[data-radix-scroll-area-viewport]');
+    if (scrollViewport) {
+      setTimeout(() => {
+        scrollViewport.scrollTop = scrollViewport.scrollHeight;
+      }, 0);
     }
-  }, [messages]);
+  }, [messages, isLoading]);
   
 
   const handleSendMessage = async (e: React.FormEvent) => {
@@ -101,7 +103,7 @@ export default function Chatbot() {
           <X className="w-5 h-5" />
         </Button>
       </CardHeader>
-      <CardContent className="flex-1 p-0">
+      <CardContent className="flex-1 p-0 overflow-y-auto">
         <ScrollArea className="h-full" ref={scrollAreaRef}>
           <div className="p-4 space-y-4">
             {messages.map((msg, index) => (
@@ -117,7 +119,7 @@ export default function Chatbot() {
                   </div>
                 )}
                 <div
-                  className={`max-w-[75%] rounded-lg px-3 py-2 text-sm ${
+                  className={`max-w-[75%] rounded-lg px-3 py-2 text-sm break-words ${
                     msg.role === 'bot'
                       ? 'bg-primary text-primary-foreground'
                       : 'bg-secondary text-secondary-foreground'
