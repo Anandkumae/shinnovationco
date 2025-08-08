@@ -80,7 +80,7 @@ export default function Chatbot() {
           <p className="text-sm text-foreground">Have any questions? Ask me!</p>
         </motion.div>
         <Button
-            className="rounded-full w-16 h-16 shadow-lg bg-background hover:bg-muted"
+            className="rounded-full w-16 h-16 shadow-lg bg-primary hover:bg-primary/90 text-primary-foreground"
             onClick={() => setIsOpen(true)}
             aria-label="Open chat"
         >
@@ -92,12 +92,12 @@ export default function Chatbot() {
 
   return (
     <Card className="fixed bottom-6 right-6 w-80 h-[28rem] flex flex-col shadow-2xl rounded-2xl z-50">
-      <CardHeader className="flex flex-row items-center justify-between p-4 border-b">
+      <CardHeader className="flex flex-row items-center justify-between p-4 border-b bg-primary text-primary-foreground">
         <div className="flex items-center gap-2">
-            <Bot className="w-6 h-6 text-primary" />
-            <CardTitle className="text-lg font-headline text-primary">Shinnovation Co Assistant</CardTitle>
+            <Bot className="w-6 h-6" />
+            <CardTitle className="text-lg font-headline">Shinnovation Co Assistant</CardTitle>
         </div>
-        <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)} aria-label="Close chat">
+        <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)} aria-label="Close chat" className="hover:bg-primary/80 hover:text-primary-foreground">
           <X className="w-5 h-5" />
         </Button>
       </CardHeader>
