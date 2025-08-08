@@ -42,7 +42,7 @@ export default function Footer() {
               <div>
                 <h4 className="font-semibold text-foreground">Follow Us</h4>
                 <div className="flex mt-4">
-                  <Link href="https://www.linkedin.com/company/the-shinnovation-co/" aria-label="LinkedIn">
+                  <Link href="https://www.linkedin.com/company/the-shinnovation-co/" aria-label="LinkedIn" className="ml-4">
                     <Linkedin className="h-6 w-6 hover:text-primary transition-colors" />
                   </Link>
                 </div>
