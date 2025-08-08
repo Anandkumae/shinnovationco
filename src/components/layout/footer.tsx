@@ -19,7 +19,7 @@ export default function Footer() {
           <div>
             <h3 className="text-lg font-bold font-headline text-primary">The Shinnovation Co</h3>
             <p className="mt-2 text-sm">
-              On-demand Home Services You Can Trust.
+              Building technology that brings people together and promotes well-being. Our dual-focus approach creates meaningful connections in the digital age.
             </p>
           </div>
           <div className="md:col-span-2">
