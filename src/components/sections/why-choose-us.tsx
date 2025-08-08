@@ -23,7 +23,7 @@ export default function WhyChooseUs() {
     {
       icon: <Users className="w-8 h-8 text-primary" />,
       title: "Expansive Mindset",
-      description: "Everything we do is designed for real people and real needs."
+      description: "Our expansive mindset fuels limitless innovation"
     }
   ];
 
