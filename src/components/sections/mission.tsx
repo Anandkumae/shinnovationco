@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Target, HeartHandshake, Globe } from 'lucide-react';
+import { Target, HeartHandshake, Globe, BrainCircuit } from 'lucide-react';
 
 export default function Mission() {
   return (
@@ -24,7 +24,7 @@ export default function Mission() {
             To serve and uplift all beings on our planet through meaningful innovation, compassion and conscious action. We believe in creating and promoting technologies that foster the human-nature connection.
           </p>
 
-          <div className="mt-16 grid md:grid-cols-2 gap-12 text-left">
+          <div className="mt-16 grid md:grid-cols-2 lg:grid-cols-3 gap-12 text-left">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -57,6 +57,23 @@ export default function Mission() {
               </div>
               <p className="text-lg text-muted-foreground">
                 The experience we create are not just human-centered, they are designed for the wellness of all living beings.
+              </p>
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.6 }}
+              viewport={{ once: true }}
+              className="bg-muted/30 p-8 rounded-2xl lg:col-span-1 md:col-span-2"
+            >
+              <div className="flex items-center mb-4">
+                 <div className="bg-primary/10 p-3 rounded-full mr-4">
+                  <BrainCircuit className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="text-2xl font-bold font-headline text-primary">Empathy-first innovation-second</h3>
+              </div>
+              <p className="text-lg text-muted-foreground">
+                We believe Innovation should begin with empathy, evolve with intention, and impact every corner and pillar of life on earth.
               </p>
             </motion.div>
           </div>
