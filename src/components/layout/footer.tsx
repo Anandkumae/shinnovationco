@@ -4,6 +4,7 @@
 import { Linkedin } from 'lucide-react';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
+import Logo from '../logo';
 
 export default function Footer() {
   const [year, setYear] = useState<number | null>(null);
@@ -16,8 +17,11 @@ export default function Footer() {
     <footer className="bg-muted text-muted-foreground mt-auto">
       <div className="container mx-auto px-6 py-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div>
-            <h3 className="text-lg font-bold font-headline text-primary">The Shinnovation Co</h3>
+          <div className="flex flex-col">
+            <div className="flex items-center gap-2">
+              <Logo className="h-10 w-10" />
+              <h3 className="text-lg font-bold font-headline text-primary">The Shinnovation Co</h3>
+            </div>
             <p className="mt-2 text-sm">
               Building technology that brings people together and promotes well-being. Our dual-focus approach creates meaningful connections in the digital age.
             </p>
