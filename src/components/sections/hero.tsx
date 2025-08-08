@@ -11,16 +11,8 @@ export default function Hero() {
           transition={{ duration: 0.6 }} 
           className="text-4xl md:text-7xl font-extrabold font-headline mb-4 text-background"
         >
-          On-demand Home Services You Can Trust
+          Building the future, Together
         </motion.h1>
-        <motion.p 
-          initial={{ opacity: 0 }} 
-          animate={{ opacity: 1 }} 
-          transition={{ delay: 0.2, duration: 0.6 }} 
-          className="text-lg md:text-xl mb-8 text-background/80"
-        >
-          Book top-rated experts for cleaning, beauty, appliances & more
-        </motion.p>
       </div>
     </section>
   )
