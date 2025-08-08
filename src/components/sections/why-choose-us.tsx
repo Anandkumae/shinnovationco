@@ -1,6 +1,6 @@
 
 'use client'
-import { BadgeCheck, Lock, ShieldCheck, Users } from "lucide-react";
+import { BadgeCheck, Lock, ShieldCheck, Users, TrendingUp } from "lucide-react";
 import { motion } from "framer-motion";
 
 export default function WhyChooseUs() {
@@ -24,6 +24,11 @@ export default function WhyChooseUs() {
       icon: <Users className="w-8 h-8 text-primary" />,
       title: "Expansive Mindset",
       description: "Our expansive mindset fuels limitless innovation"
+    },
+    {
+      icon: <TrendingUp className="w-8 h-8 text-primary" />,
+      title: "Sustainable Growth",
+      description: "Our solutions drive measurable results for business and communities."
     }
   ];
 
@@ -62,7 +67,7 @@ export default function WhyChooseUs() {
           </p>
         </motion.div>
         <motion.div 
-          className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4"
+          className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-3"
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
