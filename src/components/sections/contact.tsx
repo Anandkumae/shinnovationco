@@ -74,8 +74,8 @@ export default function Contact() {
       const result = await saveContactMessage(values);
       if (result.success) {
         toast({
-          title: "Message Sent! We'll be in touch.",
-          description: `Category: ${result.category} | Sentiment: ${result.sentiment}`,
+          title: "Message Sent!",
+          description: "We'll be in touch soon. Thanks for connecting!",
         })
         form.reset();
         const serviceField = document.getElementById('service-selection');
