@@ -10,7 +10,7 @@ export default function Header() {
       <div className="container mx-auto flex h-16 max-w-screen-2xl items-center justify-between px-4 sm:px-6">
         <Link href="/" className="flex items-center gap-2">
           <Logo className="h-10 w-10 text-primary" />
-          <span className="text-lg font-bold font-headline text-primary">Shinnovation Co</span>
+          <span className="text-lg font-bold font-headline text-primary">The Shinnovation Co</span>
         </Link>
       </div>
     </header>

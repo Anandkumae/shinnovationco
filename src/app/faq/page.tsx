@@ -15,7 +15,7 @@ const faqs = [
   },
   {
     question: "Are the service professionals verified?",
-    answer: "Yes, absolutely. Every professional on the Shinnovation Co platform undergoes a rigorous background check and is vetted for quality and experience to ensure you receive top-tier service."
+    answer: "Yes, absolutely. Every professional on The Shinnovation Co platform undergoes a rigorous background check and is vetted for quality and experience to ensure you receive top-tier service."
   },
   {
     question: "How does payment work?",

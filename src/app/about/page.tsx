@@ -12,7 +12,7 @@ export default function AboutPage() {
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">
               <h1 className="text-4xl md:text-6xl font-extrabold font-headline text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
-                About Shinnovation Co
+                About The Shinnovation Co
               </h1>
               <p className="mt-4 text-lg md:text-xl text-muted-foreground">
                 We are a purpose-driven company dedicated to connecting skilled professionals with those who need their services, all while fostering a healthier planet.
@@ -40,7 +40,7 @@ export default function AboutPage() {
                   <h2 className="text-2xl md:text-3xl font-bold font-headline text-primary">Who We Are</h2>
                 </div>
                 <p className="text-muted-foreground text-lg">
-                  Shinnovation Co was founded on a simple idea: make it easy to find trusted, skilled professionals for any job, while also creating opportunities for those professionals to grow their businesses. We are a team of technologists, designers, and visionaries passionate about building a platform that is not just human-centered, but biosphere-centered.
+                  The Shinnovation Co was founded on a simple idea: make it easy to find trusted, skilled professionals for any job, while also creating opportunities for those professionals to grow their businesses. We are a team of technologists, designers, and visionaries passionate about building a platform that is not just human-centered, but biosphere-centered.
                 </p>
               </section>
 

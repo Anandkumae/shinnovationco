@@ -17,12 +17,12 @@ export default function TermsPage() {
 
             <h2>1. Introduction</h2>
             <p>
-              Welcome to Shinnovation Co ("Company", "we", "our", "us")! These Terms of Service ("Terms") govern your use of our website and services. By accessing or using our service, you agree to be bound by these Terms.
+              Welcome to The Shinnovation Co ("Company", "we", "our", "us")! These Terms of Service ("Terms") govern your use of our website and services. By accessing or using our service, you agree to be bound by these Terms.
             </p>
 
             <h2>2. Services</h2>
             <p>
-              Shinnovation Co provides a platform to connect users seeking professional services with verified service providers. We act as a facilitator but are not responsible for the services rendered by the providers.
+              The Shinnovation Co provides a platform to connect users seeking professional services with verified service providers. We act as a facilitator but are not responsible for the services rendered by the providers.
             </p>
 
             <h2>3. User Accounts</h2>
@@ -37,7 +37,7 @@ export default function TermsPage() {
 
             <h2>5. Limitation of Liability</h2>
             <p>
-              To the fullest extent permitted by law, Shinnovation Co shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly.
+              To the fullest extent permitted by law, The Shinnovation Co shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly.
             </p>
 
             <h2>6. Governing Law</h2>
