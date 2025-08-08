@@ -4,7 +4,6 @@ import Hero from '@/components/sections/hero';
 import WhyChooseUs from '@/components/sections/why-choose-us';
 import Mission from '@/components/sections/mission';
 import Quote from '@/components/sections/quote';
-import Biosphere from '@/components/sections/biosphere';
 import Contact from '@/components/sections/contact';
 
 export default function Home() {
@@ -16,7 +15,6 @@ export default function Home() {
         <Mission />
         <Quote />
         <WhyChooseUs />
-        <Biosphere />
         <Contact />
       </main>
       <Footer />
