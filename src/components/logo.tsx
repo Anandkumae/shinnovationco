@@ -1,15 +1,27 @@
 import * as React from 'react';
-import Image from 'next/image';
 
-const Logo = ({ className, ...props }: React.ImgHTMLAttributes<HTMLImageElement>) => (
-    <Image
-        src="/logo.jpeg"
-        alt="The Shinnovation Co Logo"
-        width={40}
-        height={40}
+const Logo = ({ className, ...props }: React.SVGProps<SVGSVGElement>) => (
+    <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 100 100"
         className={className}
         {...props}
-    />
+    >
+        <g>
+            <path
+                fill="#4DB6AC" // Teal color
+                d="M50,5 C25.1,5 5,25.1 5,50 C5,74.9 25.1,95 50,95 C74.9,95 95,74.9 95,50 C95,25.1 74.9,5 50,5 Z M50,87 C29.6,87 13,70.4 13,50 C13,29.6 29.6,13 50,13 C70.4,13 87,29.6 87,50 C87,70.4 70.4,87 50,87 Z"
+            />
+            <path
+                fill="#64B5F6" // Soft Blue
+                d="M60.3,39.7c-4.4-4.4-10.2-6.8-16.3-6.8c-6.1,0-11.9,2.4-16.3,6.8c-1,1-1,2.6,0,3.5l3.5,3.5c1,1,2.6,1,3.5,0c2.4-2.4,5.7-3.8,9.2-3.8s6.8,1.4,9.2,3.8c1,1,2.6,1,3.5,0l3.5-3.5C61.3,42.3,61.3,40.7,60.3,39.7z"
+            />
+            <path
+                fill="#64B5F6" // Soft Blue
+                d="M72.2,51.6c-4.4-4.4-10.2-6.8-16.3-6.8c-0.6,0-1.2,0-1.8,0.1c-1.3,0.2-2.3,1.5-2.1,2.8c0.2,1.3,1.5,2.3,2.8,2.1c0.5,0,1,0,1.5,0c4.8,0,9.4,1.9,12.8,5.2c1,1,2.6,1,3.5,0l3.5-3.5C73.2,54.2,73.2,52.5,72.2,51.6z"
+            />
+        </g>
+    </svg>
 );
 
 export default Logo;
