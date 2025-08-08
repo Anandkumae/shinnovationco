@@ -8,6 +8,7 @@ import { ScrollArea } from '@/components/ui/scroll-area';
 import { MessageCircle, X, Bot, User, Loader2 } from 'lucide-react';
 import { chat } from '@/ai/flows/chatbot-flow';
 import { motion } from 'framer-motion';
+import Image from 'next/image';
 
 interface Message {
   role: 'user' | 'bot';
@@ -79,11 +80,11 @@ export default function Chatbot() {
           <p className="text-sm text-foreground">Have any questions? Ask me!</p>
         </motion.div>
         <Button
-            className="rounded-full w-16 h-16 shadow-lg"
+            className="rounded-full w-16 h-16 shadow-lg bg-background hover:bg-muted"
             onClick={() => setIsOpen(true)}
             aria-label="Open chat"
         >
-            <MessageCircle className="w-8 h-8" />
+            <Image src="https://placehold.co/40x40.png" alt="Chatbot Icon" width={32} height={32} data-ai-hint="logo" />
         </Button>
       </div>
     );
@@ -93,7 +94,7 @@ export default function Chatbot() {
     <Card className="fixed bottom-6 right-6 w-80 h-[28rem] flex flex-col shadow-2xl rounded-2xl z-50">
       <CardHeader className="flex flex-row items-center justify-between p-4 border-b">
         <div className="flex items-center gap-2">
-            <Bot className="w-6 h-6 text-primary" />
+            <Image src="https://placehold.co/40x40.png" alt="Shinnovation Co Logo" width={24} height={24} data-ai-hint="logo" />
             <CardTitle className="text-lg font-headline">Shinnovation Co Assistant</CardTitle>
         </div>
         <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)} aria-label="Close chat">
@@ -111,8 +112,8 @@ export default function Chatbot() {
                 }`}
               >
                 {msg.role === 'bot' && (
-                  <div className="bg-primary/10 p-2 rounded-full">
-                    <Bot className="w-5 h-5 text-primary" />
+                   <div className="bg-primary/10 p-2 rounded-full">
+                    <Image src="https://placehold.co/40x40.png" alt="Shinnovation Co Logo" width={20} height={20} className="rounded-full" data-ai-hint="logo" />
                   </div>
                 )}
                 <div
