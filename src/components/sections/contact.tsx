@@ -107,7 +107,7 @@ export default function Contact() {
           <div className="grid gap-10 lg:grid-cols-2 items-center">
             <div className="space-y-4 text-center lg:text-left">
               <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline text-transparent bg-clip-text bg-gradient-to-r from-secondary to-primary">
-                Get in Touch
+                Contact Us
               </h2>
               <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed mx-auto lg:mx-0">
                 Have questions or want to book a service? Send us a message, and we'll respond as soon as possible.
