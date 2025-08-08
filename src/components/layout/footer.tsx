@@ -1,7 +1,7 @@
 
 "use client";
 
-import { Facebook, Instagram, Linkedin, Twitter } from 'lucide-react';
+import { Linkedin } from 'lucide-react';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 
@@ -42,15 +42,6 @@ export default function Footer() {
               <div>
                 <h4 className="font-semibold text-foreground">Follow Us</h4>
                 <div className="flex mt-4 space-x-4">
-                  <Link href="#" aria-label="Facebook">
-                    <Facebook className="h-6 w-6 hover:text-primary transition-colors" />
-                  </Link>
-                  <Link href="#" aria-label="Twitter">
-                    <Twitter className="h-6 w-6 hover:text-primary transition-colors" />
-                  </Link>
-                  <Link href="#" aria-label="Instagram">
-                    <Instagram className="h-6 w-6 hover:text-primary transition-colors" />
-                  </Link>
                   <Link href="https://www.linkedin.com/company/the-shinnovation-co/" aria-label="LinkedIn">
                     <Linkedin className="h-6 w-6 hover:text-primary transition-colors" />
                   </Link>
