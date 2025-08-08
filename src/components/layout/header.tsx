@@ -4,7 +4,7 @@
 import Link from 'next/link';
 import Logo from '../logo';
 import { Button } from "@/components/ui/button"
-import { Sheet, SheetContent, SheetTrigger, SheetClose } from "@/components/ui/sheet"
+import { Sheet, SheetContent, SheetTrigger, SheetClose, SheetHeader, SheetTitle } from "@/components/ui/sheet"
 import { Menu, Home, Target, BadgeCheck, Mail } from 'lucide-react'
 import { usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
@@ -34,15 +34,17 @@ export default function Header() {
                 <span className="sr-only">Open menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="left" className="w-[300px] sm:w-[400px]">
-               <div className="p-6">
-                 <SheetClose asChild>
-                   <Link href="/" className="flex items-center gap-2 mb-8">
-                    <Logo className="h-10 w-10" />
-                    <span className="text-lg font-bold font-headline text-primary">The Shinnovation Co</span>
-                  </Link>
-                 </SheetClose>
-                <nav className="flex flex-col gap-4">
+            <SheetContent side="left" className="w-[300px] sm:w-[400px] p-0">
+               <SheetHeader className="p-6">
+                  <SheetTitle className="sr-only">Main Menu</SheetTitle>
+                   <SheetClose asChild>
+                     <Link href="/" className="flex items-center gap-2 mb-8">
+                      <Logo className="h-10 w-10" />
+                      <span className="text-lg font-bold font-headline text-primary">The Shinnovation Co</span>
+                    </Link>
+                   </SheetClose>
+                </SheetHeader>
+                <nav className="flex flex-col gap-4 px-6">
                   {navLinks.map((link) => (
                     <SheetClose asChild key={link.href}>
                       <Link
@@ -58,7 +60,6 @@ export default function Header() {
                     </SheetClose>
                   ))}
                 </nav>
-              </div>
             </SheetContent>
           </Sheet>
         </div>
