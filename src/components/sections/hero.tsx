@@ -13,6 +13,14 @@ export default function Hero() {
         >
           Building the future, Together
         </motion.h1>
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="mt-6 text-lg md:text-2xl font-semibold text-background/80"
+        >
+          We're creating innovative solutions that bridge the gap between technology and human connection. Our dual-focus approach brings together the best of both worlds.
+        </motion.p>
       </div>
     </section>
   )
