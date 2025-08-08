@@ -51,7 +51,7 @@ export default function Footer() {
                   <Link href="#" aria-label="Instagram">
                     <Instagram className="h-6 w-6 hover:text-primary transition-colors" />
                   </Link>
-                  <Link href="#" aria-label="LinkedIn">
+                  <Link href="https://www.linkedin.com/company/the-shinnovation-co/" aria-label="LinkedIn">
                     <Linkedin className="h-6 w-6 hover:text-primary transition-colors" />
                   </Link>
                 </div>
