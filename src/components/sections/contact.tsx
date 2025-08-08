@@ -110,7 +110,7 @@ export default function Contact() {
                 Contact Us
               </h2>
               <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed mx-auto lg:mx-0">
-                Have questions or want to book a service? Send us a message, and we'll respond as soon as possible.
+                We'd love to hear from you! Fill out the form below and our team will get back to you soon.
               </p>
             </div>
             <div className="space-y-4">
