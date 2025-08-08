@@ -9,7 +9,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: -30 }} 
           animate={{ opacity: 1, y: 0 }} 
           transition={{ duration: 0.6 }} 
-          className="text-4xl md:text-7xl font-extrabold font-headline mb-4 text-background"
+          className="text-4xl md:text-7xl font-bold font-headline mb-4 text-background"
         >
           Building the future, Together
         </motion.h1>
