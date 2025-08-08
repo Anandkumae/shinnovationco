@@ -1,7 +1,5 @@
 'use client'
-import { Button } from '@/components/ui/button';
 import { motion } from 'framer-motion';
-import Link from 'next/link';
 
 export default function Hero() {
   return (
@@ -23,27 +21,6 @@ export default function Hero() {
         >
           Book top-rated experts for cleaning, beauty, appliances & more
         </motion.p>
-        <motion.div 
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.4, duration: 0.6 }}
-          className="flex flex-col sm:flex-row justify-center gap-4"
-        >
-          <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-            <Link href="/#services">
-              <Button size="lg" className="w-full sm:w-auto bg-accent text-accent-foreground hover:bg-accent/90 shadow-lg">
-                Book a Service
-              </Button>
-            </Link>
-          </motion.div>
-          <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-            <Link href="/join-provider">
-              <Button size="lg" variant="secondary" className="w-full sm:w-auto shadow-lg">
-                Join as a Provider
-              </Button>
-            </Link>
-          </motion.div>
-        </motion.div>
       </div>
     </section>
   )
