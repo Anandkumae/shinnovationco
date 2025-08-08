@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Target } from 'lucide-react';
+import { Target, HeartHandshake } from 'lucide-react';
 
 export default function Mission() {
   return (
@@ -12,7 +12,7 @@ export default function Mission() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="text-center max-w-3xl mx-auto"
+          className="text-center max-w-4xl mx-auto"
         >
           <div className="flex justify-center mb-6">
             <div className="bg-primary/10 p-4 rounded-full">
@@ -23,6 +23,26 @@ export default function Mission() {
           <p className="mt-6 text-lg md:text-xl text-muted-foreground">
             To serve and uplift all beings on our planet through meaningful innovation, compassion and conscious action. We believe in creating and promoting technologies that foster the human-nature connection.
           </p>
+
+          <div className="mt-16 grid md:grid-cols-1 gap-12 text-left">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              viewport={{ once: true }}
+              className="bg-muted/30 p-8 rounded-2xl"
+            >
+              <div className="flex items-center mb-4">
+                 <div className="bg-primary/10 p-3 rounded-full mr-4">
+                  <HeartHandshake className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="text-2xl font-bold font-headline text-primary">Purpose-Driven</h3>
+              </div>
+              <p className="text-lg text-muted-foreground">
+                Our purpose is to build technologies that serve the wellness of our world.
+              </p>
+            </motion.div>
+          </div>
         </motion.div>
       </div>
     </section>
