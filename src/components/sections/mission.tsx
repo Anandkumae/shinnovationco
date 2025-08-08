@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Target, HeartHandshake } from 'lucide-react';
+import { Target, HeartHandshake, Globe } from 'lucide-react';
 
 export default function Mission() {
   return (
@@ -24,7 +24,7 @@ export default function Mission() {
             To serve and uplift all beings on our planet through meaningful innovation, compassion and conscious action. We believe in creating and promoting technologies that foster the human-nature connection.
           </p>
 
-          <div className="mt-16 grid md:grid-cols-1 gap-12 text-left">
+          <div className="mt-16 grid md:grid-cols-2 gap-12 text-left">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -40,6 +40,23 @@ export default function Mission() {
               </div>
               <p className="text-lg text-muted-foreground">
                 Our purpose is to build technologies that serve the wellness of our world.
+              </p>
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.4 }}
+              viewport={{ once: true }}
+              className="bg-muted/30 p-8 rounded-2xl"
+            >
+              <div className="flex items-center mb-4">
+                 <div className="bg-primary/10 p-3 rounded-full mr-4">
+                  <Globe className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="text-2xl font-bold font-headline text-primary">Biosphere-Centered</h3>
+              </div>
+              <p className="text-lg text-muted-foreground">
+                The experience we create are not just human-centered, they are designed for the wellness of all living beings.
               </p>
             </motion.div>
           </div>
