@@ -1,3 +1,4 @@
+
 'use client'
 import { motion } from 'framer-motion';
 
@@ -11,7 +12,7 @@ export default function Hero() {
           transition={{ duration: 0.6 }} 
           className="text-4xl md:text-7xl font-semibold font-headline mb-4"
         >
-          Building a <span className="text-secondary">Sustainable Tomorrow</span>
+          Building a <span className="text-primary">Sustainable</span> <span className="text-secondary">Tomorrow</span>
         </motion.h1>
         <motion.p
           initial={{ opacity: 0, y: 20 }}
