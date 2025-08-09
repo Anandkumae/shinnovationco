@@ -17,9 +17,9 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="mt-6 text-lg md:text-2xl font-semibold text-foreground/80"
+          className="mt-6 text-lg md:text-2xl font-semibold text-foreground/80 mx-auto"
         >
-          We're creating innovative solutions that bridge the gap between technology and human connection. Our dual-focus approach brings together the best of both worlds.
+          We're creating innovative solutions that bridge the gap between technology and human connection. Our dual-focus approach creates meaningful connections in the digital age.
         </motion.p>
       </div>
     </section>
