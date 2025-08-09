@@ -11,7 +11,7 @@ export default function Hero() {
           transition={{ duration: 0.6 }} 
           className="text-4xl md:text-7xl font-semibold font-headline mb-4"
         >
-          Building the future, <span className="text-blue-600">Together</span>
+          Building a <span className="text-blue-600">Sustainable Tomorrow</span>
         </motion.h1>
         <motion.p
           initial={{ opacity: 0, y: 20 }}
