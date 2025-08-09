@@ -5,6 +5,7 @@ import { useForm } from "react-hook-form"
 import { z } from "zod"
 import { motion } from "framer-motion"
 import { useEffect } from "react"
+import { Mail } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
 import {
@@ -110,8 +111,14 @@ export default function Contact() {
                 Contact Us
               </h2>
               <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed mx-auto lg:mx-0">
-                We'd love to hear from you! Fill out the form below and our team will get back to you soon.
+                We'd love to hear from you! Fill out the form below or send us an email. Our team will get back to you soon.
               </p>
+               <div className="flex items-center justify-center lg:justify-start gap-2 text-muted-foreground pt-4">
+                <Mail className="h-5 w-5" />
+                <a href="mailto:aryanshinde.shinnovationco@gmail.com" className="hover:text-primary transition-colors">
+                  aryanshinde.shinnovationco@gmail.com
+                </a>
+              </div>
             </div>
             <div className="space-y-4">
                 <div id="service-selection" style={{display: 'none'}} className="bg-primary/10 p-4 rounded-lg text-center">
