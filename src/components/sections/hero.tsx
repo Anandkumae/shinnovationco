@@ -19,7 +19,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="mt-6 text-lg md:text-2xl font-semibold text-foreground/80 mx-auto"
         >
-          We're creating innovative solutions that bridge the gap between technology and human connection. Our dual-focus approach creates meaningful connections in the digital age.
+          Building technology that brings people together and promotes well-being. Our dual-focus approach creates meaningful connections in the digital age.
         </motion.p>
       </div>
     </section>
