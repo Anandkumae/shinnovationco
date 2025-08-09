@@ -14,12 +14,12 @@ export default function WhyChooseUs() {
     {
       icon: <Users className="w-8 h-8 text-primary" />,
       title: "Expansive Mindset",
-      description: "Our expansive mindset fuels limitless innovation"
+      description: "Our expansive mindset fuels limitless innovation."
     },
     {
       icon: <TrendingUp className="w-8 h-8 text-primary" />,
       title: "Sustainable GREEN",
-      description: "Where innovation meets long-term impact"
+      description: "Where innovation meets long-term impact."
     }
   ];
 
@@ -44,7 +44,7 @@ export default function WhyChooseUs() {
   };
 
   return (
-    <section id="why-us" className="py-16 md:py-24 bg-muted/20">
+    <section id="why-us" className="py-12 md:py-16 bg-muted/20">
       <div className="container mx-auto px-6">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}

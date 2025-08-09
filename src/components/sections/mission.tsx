@@ -10,7 +10,7 @@ export default function Mission() {
     {
       icon: <HeartHandshake className="w-8 h-8 text-primary" />,
       title: "Purpose-Driven",
-      description: "Our purpose is to build technologies that serve for the wellness of our world"
+      description: "Our purpose is to build technologies that serve for the wellness of our world."
     },
     {
       icon: <Globe className="w-8 h-8 text-primary" />,
@@ -45,7 +45,7 @@ export default function Mission() {
   };
   
   return (
-    <section id="mission" className="py-16 md:py-24 bg-background">
+    <section id="mission" className="py-12 md:py-16 bg-background">
       <div className="container mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

@@ -21,7 +21,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="mt-6 text-lg md:text-2xl font-semibold text-foreground/80 mx-auto"
         >
-          Building technology that brings people together and promotes well-being. Our dual-focus approach creates meaningful connections in the digital age.
+          Innovating today with solutions that create lasting impact for generations to come.
         </motion.p>
       </div>
     </section>
