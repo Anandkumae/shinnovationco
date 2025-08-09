@@ -55,7 +55,7 @@ export default function WhyChooseUs() {
         >
           <h2 className="text-3xl md:text-5xl font-bold font-headline">Why Choose Us?</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Discover What makes The Shinnovation Co the right partner for your future.
+            Discover what makes The Shinnovation Co. the right partner for your future.
           </p>
         </motion.div>
         <motion.div 
