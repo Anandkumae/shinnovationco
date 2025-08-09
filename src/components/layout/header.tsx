@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Logo from '../logo';
 import { Button } from "@/components/ui/button"
 import { Sheet, SheetContent, SheetTrigger, SheetClose, SheetHeader, SheetTitle } from "@/components/ui/sheet"
-import { Menu, Home, Target, BadgeCheck, Mail } from 'lucide-react'
+import { Menu, Home, Target, BadgeCheck, Mail, DollarSign } from 'lucide-react'
 import { usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
 
@@ -13,6 +13,7 @@ const navLinks = [
   { href: '/', label: 'Home', icon: Home },
   { href: '/#mission', label: 'Our Mission', icon: Target },
   { href: '/#why-us', label: 'Why Choose Us', icon: BadgeCheck },
+  { href: '/pricing', label: 'Pricing', icon: DollarSign },
   { href: '/#contact', label: 'Contact Us', icon: Mail },
 ];
 
@@ -24,7 +25,7 @@ export default function Header() {
       <div className="container mx-auto flex h-16 max-w-screen-2xl items-center justify-between px-4 sm:px-6">
         <Link href="/" className="flex items-center gap-2">
           <Logo className="h-10 w-10" />
-          <span className="text-lg font-bold font-headline text-primary">The Shinnovation Co.</span>
+          <span className="text-lg font-bold font-headline text-primary">The Shinnovation Co..</span>
         </Link>
         <div className="md:hidden">
            <Sheet>
@@ -40,7 +41,7 @@ export default function Header() {
                    <SheetClose asChild>
                      <Link href="/" className="flex items-center gap-2 mb-8">
                       <Logo className="h-10 w-10" />
-                      <span className="text-lg font-bold font-headline text-primary">The Shinnovation Co.</span>
+                      <span className="text-lg font-bold font-headline text-primary">The Shinnovation Co..</span>
                     </Link>
                    </SheetClose>
                 </SheetHeader>

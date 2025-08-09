@@ -20,7 +20,7 @@ export default function Footer() {
           <div className="flex flex-col">
             <div className="flex items-center gap-2">
               <Logo className="h-10 w-10" />
-              <h3 className="text-lg font-bold font-headline text-primary">The Shinnovation Co.</h3>
+              <h3 className="text-lg font-bold font-headline text-primary">The Shinnovation Co..</h3>
             </div>
           </div>
           <div className="md:col-span-2">
@@ -29,6 +29,7 @@ export default function Footer() {
                 <h4 className="font-semibold text-foreground">Quick Links</h4>
                 <ul className="mt-4 space-y-2 text-sm">
                   <li><Link href="/about" className="hover:text-primary transition-colors">About Us</Link></li>
+                  <li><Link href="/pricing" className="hover:text-primary transition-colors">Pricing</Link></li>
                   <li><Link href="/#contact" className="hover:text-primary transition-colors">Contact</Link></li>
                 </ul>
               </div>
@@ -51,7 +52,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-6 text-center text-sm">
-           {year && <p>&copy; {year} The Shinnovation Co. All rights reserved.</p>}
+           {year && <p>&copy; {year} The Shinnovation Co.. All rights reserved.</p>}
         </div>
       </div>
     </footer>
