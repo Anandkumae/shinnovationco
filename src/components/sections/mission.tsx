@@ -18,7 +18,7 @@ export default function Mission() {
       description: "The experience we create are not just human-centered, they are designed for the wellness of all living beings."
     },
     {
-      icon: <BrainCircuit className="w-8 h-8 text-primary" />,
+      icon: <BrainCircuit className="w-8 h-8 text-primary rotate-90" />,
       title: "Empathy-first innovation-second",
       description: "We believe Innovation should begin with empathy, evolve with intention, and impact every corner and pillar of life on earth."
     }
