@@ -19,8 +19,8 @@ export default function Mission() {
     },
     {
       icon: <BrainCircuit className="w-8 h-8 text-primary rotate-90" />,
-      title: "Empathy-first innovation-second",
-      description: "We believe Innovation should begin with empathy, evolve with intention, and impact every corner and pillar of life on earth."
+      title: "Empathy-first Innovation-second",
+      description: "We believe innovation should begin with empathy, evolve with intention, and impact every corner and pillar of life on earth."
     }
   ];
 
@@ -76,7 +76,6 @@ export default function Mission() {
             <motion.div 
               key={index} 
               variants={itemVariants}
-              className="lg:col-span-1 md:col-span-2"
             >
               <Card className="text-center h-full bg-muted/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
                 <CardHeader className="items-center">
