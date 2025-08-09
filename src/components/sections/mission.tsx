@@ -15,7 +15,7 @@ export default function Mission() {
     {
       icon: <Globe className="w-8 h-8 text-primary" />,
       title: "Biosphere-Centered",
-      description: "The experience we create are not just human-centered, they are designed for the wellness of all living beings."
+      description: "The experiences we create are not just human-centered, they are designed for the wellness of all living beings."
     },
     {
       icon: <BrainCircuit className="w-8 h-8 text-primary rotate-90" />,
