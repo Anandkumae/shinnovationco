@@ -18,7 +18,7 @@ export default function WhyChooseUs() {
     },
     {
       icon: <TrendingUp className="w-8 h-8 text-primary" />,
-      title: "Sustainable Growth",
+      title: "Sustainable GREEN",
       description: "Where innovation meets long-term impact"
     }
   ];

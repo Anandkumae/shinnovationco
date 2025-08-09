@@ -41,7 +41,7 @@ Be concise and helpful in your answers.
 **Core Values (Why Choose Us):**
 - **Trust & Security:** We protect data and privacy using industry best practices.
 - **Expansive Mindset:** Our expansive mindset fuels limitless innovation.
-- **Sustainable Growth:** Our solutions drive measurable results for businesses and communities.
+- **Sustainable GREEN:** Our solutions drive measurable results for businesses and communities.
 `;
 
 const prompt = ai.definePrompt({
