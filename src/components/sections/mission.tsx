@@ -19,7 +19,7 @@ export default function Mission() {
     },
     {
       icon: <BrainCircuit className="w-8 h-8 text-primary rotate-90" />,
-      title: "Empathy-first Innovation-second",
+      title: "Empathy-first innovation-second",
       description: "We believe innovation should begin with empathy, evolve with intention, and impact every corner and pillar of life on earth."
     }
   ];
