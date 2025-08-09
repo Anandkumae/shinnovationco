@@ -19,7 +19,7 @@ export default function Mission() {
     },
     {
       icon: <BrainCircuit className="w-8 h-8 text-primary rotate-90" />,
-      title: "Empathy-first innovation-second",
+      title: "Empathy-first<br/>innovation-second",
       description: "We believe innovation should begin with empathy, evolve with intention, and impact every corner and pillar of life on earth."
     }
   ];
@@ -82,7 +82,10 @@ export default function Mission() {
                   <div className="flex items-center justify-center bg-primary/10 p-4 rounded-full mb-4">
                     {mission.icon}
                   </div>
-                  <CardTitle className="text-xl font-bold font-headline text-primary">{mission.title}</CardTitle>
+                  <CardTitle 
+                    className="text-xl font-bold font-headline text-primary"
+                    dangerouslySetInnerHTML={{ __html: mission.title }}
+                  />
                 </CardHeader>
                 <CardContent>
                   <p className="text-muted-foreground">{mission.description}</p>
