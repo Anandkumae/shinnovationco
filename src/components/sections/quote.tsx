@@ -16,6 +16,9 @@ export default function Quote() {
           <blockquote className="text-2xl md:text-4xl font-bold font-headline text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
             "Technology should enhance human-nature connection, not replace it."
           </blockquote>
+          <p className="mt-6 text-lg text-muted-foreground">
+            This simple principle guides everything we do, from the products we build to the communities we nurture.
+          </p>
         </motion.div>
       </div>
     </section>
