@@ -29,7 +29,6 @@ export default function Footer() {
                 <h4 className="font-semibold text-foreground">Quick Links</h4>
                 <ul className="mt-4 space-y-2 text-sm">
                   <li><Link href="/about" className="hover:text-primary transition-colors">About Us</Link></li>
-                  <li><Link href="/pricing" className="hover:text-primary transition-colors">Pricing</Link></li>
                   <li><Link href="/#contact" className="hover:text-primary transition-colors">Contact</Link></li>
                 </ul>
               </div>

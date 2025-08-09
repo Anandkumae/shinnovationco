@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Logo from '../logo';
 import { Button } from "@/components/ui/button"
 import { Sheet, SheetContent, SheetTrigger, SheetClose, SheetHeader, SheetTitle } from "@/components/ui/sheet"
-import { Menu, Home, Target, BadgeCheck, Mail, DollarSign } from 'lucide-react'
+import { Menu, Home, Target, BadgeCheck, Mail } from 'lucide-react'
 import { usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
 
@@ -13,7 +13,6 @@ const navLinks = [
   { href: '/', label: 'Home', icon: Home },
   { href: '/#mission', label: 'Our Mission', icon: Target },
   { href: '/#why-us', label: 'Why Choose Us', icon: BadgeCheck },
-  { href: '/pricing', label: 'Pricing', icon: DollarSign },
   { href: '/#contact', label: 'Contact Us', icon: Mail },
 ];
 
