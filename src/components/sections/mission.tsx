@@ -40,7 +40,7 @@ export default function Mission() {
                 <h3 className="text-xl font-bold font-headline text-primary">Purpose-Driven</h3>
               </div>
               <p className="text-muted-foreground">
-                serve for the wellness of our world
+                Our purpose is to build technologies that serve for the wellness of our world
               </p>
             </motion.div>
             <motion.div
