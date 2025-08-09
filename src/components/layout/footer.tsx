@@ -22,9 +22,6 @@ export default function Footer() {
               <Logo className="h-10 w-10" />
               <h3 className="text-lg font-bold font-headline text-primary">The Shinnovation Co</h3>
             </div>
-            <p className="mt-2 text-sm">
-              Building technology that brings people together and promotes well-being. Our dual-focus approach creates meaningful connections in the digital age.
-            </p>
           </div>
           <div className="md:col-span-2">
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-8">
