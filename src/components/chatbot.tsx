@@ -97,7 +97,7 @@ export default function Chatbot() {
       <CardHeader className="flex flex-row items-center justify-between p-4 border-b bg-primary text-primary-foreground">
         <div className="flex items-center gap-2">
             <Bot className="w-6 h-6" />
-            <CardTitle className="text-lg font-headline">The Shinnovation Co Assistant</CardTitle>
+            <CardTitle className="text-lg font-headline">The Shinnovation Co. Assistant</CardTitle>
         </div>
         <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)} aria-label="Close chat" className="hover:bg-primary/80 hover:text-primary-foreground">
           <X className="w-5 h-5" />
