@@ -10,9 +10,10 @@ export default function Hero() {
           initial={{ opacity: 0, y: -30 }} 
           animate={{ opacity: 1, y: 0 }} 
           transition={{ duration: 0.6 }} 
-          className="text-4xl md:text-7xl font-semibold font-headline mb-4"
+          className="text-4xl md:text-7xl font-semibold font-headline mb-4 leading-tight"
         >
-          Building a <span className="text-primary">Sustainable</span> <span className="text-secondary">Tomorrow</span>
+          <span className="text-secondary">Sustainable GREEN</span><br />
+          <span className="text-primary">Tomorrow BLUE</span>
         </motion.h1>
         <motion.p
           initial={{ opacity: 0, y: 20 }}
