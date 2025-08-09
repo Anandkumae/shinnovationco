@@ -51,7 +51,7 @@ export default function WhyChooseUs() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           viewport={{ once: true }}
-          className="text-center space-y-3 mb-12"
+          className="text-center space-y-4 mb-12"
         >
           <h2 className="text-3xl md:text-5xl font-bold font-headline">Why Choose Us?</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">

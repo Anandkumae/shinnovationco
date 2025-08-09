@@ -19,7 +19,7 @@ export default function Mission() {
     },
     {
       icon: <BrainCircuit className="w-8 h-8 text-primary rotate-90" />,
-      title: "Empathy-first<br/>Innovation-second",
+      title: "Empathy-first<br/>innovation-second",
       description: "We believe innovation should begin with empathy, evolve with intention, and impact every corner and pillar of life on earth."
     }
   ];
@@ -52,15 +52,15 @@ export default function Mission() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="text-center max-w-4xl mx-auto mb-12"
+          className="text-center max-w-4xl mx-auto mb-12 space-y-4"
         >
-          <div className="flex justify-center mb-6">
+          <div className="flex justify-center">
             <div className="bg-primary/10 p-4 rounded-full">
               <Target className="w-10 h-10 text-primary" />
             </div>
           </div>
           <h2 className="text-3xl md:text-5xl font-extrabold font-headline text-foreground">Our Mission</h2>
-          <p className="mt-6 text-lg md:text-xl text-muted-foreground">
+          <p className="mt-2 text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
             To serve and uplift all beings on our planet through meaningful innovation, compassion and conscious action. We believe in creating and promoting technologies that foster the human-nature connection.
           </p>
         </motion.div>
