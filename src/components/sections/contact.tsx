@@ -104,7 +104,7 @@ export default function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           viewport={{ once: true }}
-          className="bg-gradient-to-br from-muted to-transparent p-6 md:p-12 rounded-2xl"
+          className="bg-gradient-to-br from-muted to-transparent p-4 sm:p-6 md:p-12 rounded-2xl"
         >
           <div className="grid gap-10 lg:grid-cols-2 items-center">
             <div className="space-y-4 text-center lg:text-left">
