@@ -13,7 +13,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: -30 }} 
           animate={{ opacity: 1, y: 0 }} 
           transition={{ duration: 0.6 }} 
-          className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold font-headline mb-4 leading-tight"
+          className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold font-headline mb-4 leading-tight"
         >
           Building a <span className="text-accent">Sustainable</span> <span className="text-primary">Tomorrow</span>
         </motion.h1>
@@ -21,7 +21,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="mt-6 text-lg md:text-xl font-semibold text-foreground/80 mx-auto max-w-2xl"
+          className="mt-6 text-base md:text-xl font-semibold text-foreground/80 mx-auto max-w-2xl"
         >
           Innovating today with solutions that create lasting impact for generations to come.
         </motion.p>
