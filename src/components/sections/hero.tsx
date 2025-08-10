@@ -4,7 +4,10 @@ import { motion } from 'framer-motion';
 
 export default function Hero() {
   return (
-    <section className="bg-gradient-to-br from-blue-100 to-green-50 min-h-screen flex items-center justify-center text-foreground px-4 sm:px-6 lg:px-8">
+    <section 
+      className="bg-gradient-to-br from-blue-100 to-green-50 flex items-center justify-center text-foreground px-4 sm:px-6 lg:px-8"
+      style={{ minHeight: 'calc(100vh - 4rem)' }} // 4rem is the height of the header
+    >
       <div className="text-center max-w-4xl">
         <motion.h1 
           initial={{ opacity: 0, y: -30 }} 
@@ -12,7 +15,7 @@ export default function Hero() {
           transition={{ duration: 0.6 }} 
           className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold font-headline mb-4 leading-tight"
         >
-          Building a <span className="text-secondary">Sustainable</span> <span className="text-primary">Tomorrow</span>
+          Building a <span className="text-accent">Sustainable</span> <span className="text-primary">Tomorrow</span>
         </motion.h1>
         <motion.p
           initial={{ opacity: 0, y: 20 }}
