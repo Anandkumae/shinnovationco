@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 export default function Hero() {
   return (
-    <section className="bg-gradient-to-br from-blue-100 to-green-50 min-h-[calc(100vh-4rem)] flex items-center justify-center text-foreground px-4 sm:px-6 lg:px-8 -mt-16 pt-16">
+    <section className="bg-gradient-to-br from-blue-100 to-green-50 min-h-screen flex items-center justify-center text-foreground px-4 sm:px-6 lg:px-8">
       <div className="text-center max-w-4xl">
         <motion.h1 
           initial={{ opacity: 0, y: -30 }} 
