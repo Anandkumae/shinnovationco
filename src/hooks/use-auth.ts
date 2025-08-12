@@ -13,46 +13,53 @@ export function useAuth() {
   const [isAdmin, setIsAdmin] = useState(false);
 
   useEffect(() => {
-    // First, check for the redirect result. This is crucial for the redirect flow.
-    getRedirectResult(auth)
-      .then((result) => {
+    // This function will be called to handle the full authentication flow.
+    const handleAuth = async () => {
+      try {
+        // First, check if a redirect sign-in just occurred.
+        const result = await getRedirectResult(auth);
         if (result && result.user) {
-          // A user signed in via redirect.
-          setUser(result.user);
-          setIsAdmin(result.user.email === ADMIN_EMAIL);
+          // If we have a result, a user has just signed in.
+          // The onAuthStateChanged listener below will catch this user,
+          // so we don't need to setUser here. The loading state will be handled by the listener.
         }
-      })
-      .catch((error) => {
-        console.error("Error processing redirect result:", error);
-      })
-      .finally(() => {
-        // After processing the redirect, set up the normal auth state listener.
-        const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
-          if (currentUser) {
-            setUser(currentUser);
-            setIsAdmin(currentUser.email === ADMIN_EMAIL);
-          } else {
-            // No user is signed in.
-            setUser(null);
-            setIsAdmin(false);
-          }
-          // We are done loading only after the listener has been set up.
-          setLoading(false);
-        });
+      } catch (error) {
+        // Handle errors from getRedirectResult, e.g., if the user cancels.
+        console.error("Error during redirect result processing:", error);
+      }
 
-        // Clean up the listener when the component unmounts.
-        return () => unsubscribe();
+      // After handling the potential redirect, set up the persistent auth state listener.
+      // This listener will run whenever the auth state changes, including after a successful redirect.
+      const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
+        if (currentUser) {
+          setUser(currentUser);
+          setIsAdmin(currentUser.email === ADMIN_EMAIL);
+        } else {
+          setUser(null);
+          setIsAdmin(false);
+        }
+        // We are done loading once the listener gives us the initial state.
+        setLoading(false);
       });
+
+      // Return the cleanup function for the listener.
+      return unsubscribe;
+    };
+
+    handleAuth();
+
+    // The empty dependency array ensures this effect runs only once on mount.
   }, []);
 
   const loginWithGoogle = async () => {
     const provider = new GoogleAuthProvider();
-    setLoading(true); // Set loading to true before redirecting
+    setLoading(true);
     try {
+      // Start the redirect sign-in process.
       await signInWithRedirect(auth, provider);
     } catch (error) {
-      console.error("Error signing in with Google: ", error);
-      setLoading(false); // Reset loading state on error
+      console.error("Error starting Google sign-in redirect: ", error);
+      setLoading(false);
     }
   };
 
@@ -60,12 +67,11 @@ export function useAuth() {
     setLoading(true);
     try {
       await signOut(auth);
-       setUser(null);
-       setIsAdmin(false);
+      // The onAuthStateChanged listener will handle setting user and isAdmin to null/false.
     } catch (error) {
       console.error("Error signing out: ", error);
     } finally {
-        setLoading(false);
+        // The listener will also set loading to false.
     }
   };
 
