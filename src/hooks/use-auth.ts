@@ -5,7 +5,7 @@ import { useState, useEffect } from 'react';
 import { onAuthStateChanged, signInWithEmailAndPassword, signOut, User, AuthError } from 'firebase/auth';
 import { auth } from '@/services/firebase';
 
-const ADMIN_EMAIL = process.env.NEXT_PUBLIC_ADMIN_EMAIL || 'admin@example.com';
+const ADMIN_EMAILS = (process.env.NEXT_PUBLIC_ADMIN_EMAILS || 'admin@example.com').split(',');
 
 export function useAuth() {
   const [user, setUser] = useState<User | null>(null);
@@ -14,9 +14,17 @@ export function useAuth() {
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
+    const checkAdminStatus = (currentUser: User | null) => {
+      if (currentUser?.email) {
+        setIsAdmin(ADMIN_EMAILS.includes(currentUser.email));
+      } else {
+        setIsAdmin(false);
+      }
+    };
+
     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
       setUser(currentUser);
-      setIsAdmin(currentUser?.email === ADMIN_EMAIL);
+      checkAdminStatus(currentUser);
       setLoading(false);
     });
 
