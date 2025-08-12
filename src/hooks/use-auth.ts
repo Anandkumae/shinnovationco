@@ -45,8 +45,13 @@ export function useAuth() {
       return unsubscribe;
     };
 
-    handleAuth();
+    const unsubscribe = handleAuth();
 
+    // The function returned by handleAuth is the unsubscribe function for onAuthStateChanged.
+    // We need to make sure it's called on cleanup.
+    return () => {
+      unsubscribe.then(unsub => unsub());
+    };
     // The empty dependency array ensures this effect runs only once on mount.
   }, []);
 
