@@ -15,21 +15,8 @@ export function useAuth() {
   useEffect(() => {
     // This function will be called to handle the full authentication flow.
     const handleAuth = async () => {
-      try {
-        // First, check if a redirect sign-in just occurred.
-        const result = await getRedirectResult(auth);
-        if (result && result.user) {
-          // If we have a result, a user has just signed in.
-          // The onAuthStateChanged listener below will catch this user,
-          // so we don't need to setUser here. The loading state will be handled by the listener.
-        }
-      } catch (error) {
-        // Handle errors from getRedirectResult, e.g., if the user cancels.
-        console.error("Error during redirect result processing:", error);
-      }
-
-      // After handling the potential redirect, set up the persistent auth state listener.
-      // This listener will run whenever the auth state changes, including after a successful redirect.
+      // First, set up the persistent auth state listener.
+      // This listener will run whenever the auth state changes.
       const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
         if (currentUser) {
           setUser(currentUser);
@@ -42,7 +29,19 @@ export function useAuth() {
         setLoading(false);
       });
 
-      // Return the cleanup function for the listener.
+      try {
+        // After setting the listener, check if a redirect sign-in just occurred.
+        const result = await getRedirectResult(auth);
+        if (result && result.user) {
+          // If a user is returned, the onAuthStateChanged listener above will be
+          // triggered, which will update the user state and set loading to false.
+          // No need to manually set user here.
+        }
+      } catch (error) {
+        // Handle errors from getRedirectResult, e.g., if the user cancels.
+        console.error("Error during redirect result processing:", error);
+      }
+      
       return unsubscribe;
     };
 
@@ -71,7 +70,7 @@ export function useAuth() {
     } catch (error) {
       console.error("Error signing out: ", error);
     } finally {
-        // The listener will also set loading to false.
+        // The listener will also set loading to false after state change.
     }
   };
 
