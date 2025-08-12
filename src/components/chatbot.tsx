@@ -67,7 +67,7 @@ export default function Chatbot() {
 
   if (!isOpen) {
     return (
-      <div className="fixed bottom-6 right-6 flex flex-col items-center gap-2 z-50">
+      <div className="fixed bottom-6 right-4 flex flex-col items-center gap-2 z-50">
         <motion.div
           animate={{
             opacity: [0, 1, 1, 0],
@@ -93,7 +93,7 @@ export default function Chatbot() {
   }
 
   return (
-    <Card className="fixed bottom-6 right-6 w-80 h-[28rem] flex flex-col shadow-2xl rounded-2xl z-50">
+    <Card className="fixed bottom-6 right-4 w-80 h-[28rem] flex flex-col shadow-2xl rounded-2xl z-50">
       <CardHeader className="flex flex-row items-center justify-between p-4 border-b bg-primary text-primary-foreground">
         <div className="flex items-center gap-2">
             <Bot className="w-6 h-6" />
