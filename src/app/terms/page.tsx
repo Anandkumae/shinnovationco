@@ -1,4 +1,3 @@
-export const dynamic = 'force-dynamic';
 
 import Header from "@/components/layout/header"
 import Footer from "@/components/layout/footer"
@@ -14,7 +13,7 @@ export default function TermsPage() {
               Terms of Service
             </h1>
 
-            <p>Last updated: {new Date().toLocaleDateString()}</p>
+            <p>Last updated: August 1, 2024</p>
 
             <h2>1. Introduction</h2>
             <p>
