@@ -5,8 +5,8 @@ import { motion } from 'framer-motion';
 export default function Hero() {
   return (
     <section 
-      className="bg-gradient-to-br from-blue-100 to-green-50 flex items-center justify-center text-foreground px-4 sm:px-6 lg:px-8 py-16 sm:py-0"
-      style={{ minHeight: 'calc(80vh - 4rem)' }} // 4rem is the height of the header
+      className="bg-gradient-to-br from-blue-100 to-green-50 flex items-center justify-center text-foreground px-4 sm:px-6 lg:px-8 py-16 sm:py-20"
+      style={{ minHeight: 'calc(80vh - 5rem)' }} // 5rem is the new height of the header
     >
       <div className="text-center max-w-4xl">
         <motion.h1 
