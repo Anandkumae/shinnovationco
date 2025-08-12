@@ -1,6 +1,12 @@
 # Settings to manage and configure a Firebase App Hosting backend.
 # https://firebase.google.com/docs/app-hosting/configure
 runConfig:
-  # Increase this value if you'd like to automatically spin up
-  # more instances in response to increased traffic.
+  # Increase this value to automatically spin up more instances in response to increased traffic.
   maxInstances: 1
+  # You can specify a different CPU value, this will affect your cost.
+  # cpu: 1
+# Optionally specify a minimum number of instances to run.
+# minInstances: 1
+# To use a different version of node, specify it here. For example, "18".
+# https://firebase.google.com/docs/app-hosting/configure#runtime
+runtime: nodejs20
