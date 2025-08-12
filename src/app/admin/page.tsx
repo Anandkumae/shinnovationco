@@ -7,6 +7,10 @@ import { Loader2, ShieldX, LogOut, MessageSquare } from 'lucide-react';
 import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 import ContactMessages from '@/components/admin/contact-messages';
+import { useState } from 'react';
+import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 
 function AdminDashboard() {
   const { logout } = useAuth();
@@ -48,21 +52,65 @@ function AccessDenied() {
 }
 
 function LoginPage() {
-  const { loginWithGoogle } = useAuth();
+  const { loginWithEmailPassword, error } = useAuth();
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setIsSubmitting(true);
+    await loginWithEmailPassword(email, password);
+    setIsSubmitting(false);
+  };
+
   return (
-    <div className="flex-1 flex flex-col items-center justify-center bg-background text-center p-4">
-       <div className="flex items-center gap-2 mb-4">
-        <MessageSquare className="w-10 h-10 text-primary" />
-        <h1 className="text-4xl font-bold font-headline text-primary">Admin Panel</h1>
-      </div>
-      <p className="text-muted-foreground mb-8">Please sign in with your admin Google account.</p>
-      <Button size="lg" onClick={loginWithGoogle}>
-         <svg className="mr-2 -ml-1 w-4 h-4" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="google" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 512"><path fill="currentColor" d="M488 261.8C488 403.3 391.1 504 248 504 110.8 504 0 393.2 0 256S110.8 8 248 8c66.8 0 126 23.4 172.9 62.9l-67.7 67.7C313.6 114.5 283.5 96 248 96c-88.8 0-160.1 71.1-160.1 160.1s71.4 160.1 160.1 160.1c98.2 0 135-70.4 140.8-106.9H248v-85.3h236.1c2.3 12.7 3.9 24.9 3.9 41.4z"></path></svg>
-        Sign in with Google
-      </Button>
+    <div className="flex-1 flex flex-col items-center justify-center bg-background p-4">
+      <Card className="w-full max-w-sm">
+        <CardHeader className="text-center">
+           <div className="flex items-center gap-2 mb-2 justify-center">
+             <MessageSquare className="w-8 h-8 text-primary" />
+             <h1 className="text-3xl font-bold font-headline text-primary">Admin Panel</h1>
+           </div>
+          <CardDescription>
+            Please sign in with your administrator credentials.
+          </CardDescription>
+        </CardHeader>
+        <CardContent>
+          <form onSubmit={handleSubmit} className="space-y-4">
+            <div className="space-y-2">
+              <Label htmlFor="email">Email</Label>
+              <Input
+                id="email"
+                type="email"
+                placeholder="admin@example.com"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                required
+              />
+            </div>
+            <div className="space-y-2">
+              <Label htmlFor="password">Password</Label>
+              <Input
+                id="password"
+                type="password"
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                required
+              />
+            </div>
+             {error && <p className="text-sm font-medium text-destructive">{error}</p>}
+            <Button type="submit" className="w-full" disabled={isSubmitting}>
+              {isSubmitting && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
+              Sign In
+            </Button>
+          </form>
+        </CardContent>
+      </Card>
     </div>
   );
 }
+
 
 export default function AdminPage() {
   const { user, loading, isAdmin } = useAuth();
